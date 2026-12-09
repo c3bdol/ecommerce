@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480" width="360" height="480">
+  <defs>
+    <linearGradient id="g-ddia-kleppmann" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1c2521"/>
+      <stop offset="100%" stop-color="#0b1813"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="480" rx="16" fill="url(#g-ddia-kleppmann)"/>
+  <rect x="22" y="22" width="316" height="436" rx="10" fill="none" stroke="#fdbf40" stroke-opacity="0.35" stroke-width="1.5"/>
+  <rect x="38" y="42" width="128" height="24" rx="12" fill="#fdbf40" fill-opacity="0.18"/>
+  <text x="50" y="58" font-family="system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2" fill="#fdbf40">O’REILLY</text>
+  <text x="38" y="185" font-family="Georgia, serif" font-size="28" font-weight="700" fill="#ffffff">Designing Data-Intensi</text>
+  <text x="38" y="220" font-family="Georgia, serif" font-size="26" font-weight="700" fill="#ffffff">ve Apps</text>
+  <text x="38" y="270" font-family="system-ui, sans-serif" font-size="18" font-weight="600" fill="#fdbf40">Distributed Systems</text>
+  <line x1="38" y1="380" x2="322" y2="380" stroke="#fdbf40" stroke-opacity="0.3"/>
+  <text x="38" y="414" font-family="system-ui, sans-serif" font-size="15" font-weight="600" fill="#e6e2d9">Martin Kleppmann</text>
+  <text x="38" y="436" font-family="system-ui, sans-serif" font-size="11" fill="#fdbf40" fill-opacity="0.8">FASL VERIFIED EDITION</text>
+</svg>
