@@ -1,3 +1,4 @@
+import { assetUrl } from '../lib/asset';
 import { type FormEvent, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { StorefrontFooter } from '../components/StorefrontFooter';
@@ -65,7 +66,7 @@ export function CheckoutPage() {
         <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
           <div>
             <div className="inline-flex items-center gap-2 text-[12px] font-bold uppercase tracking-[0.6px] text-[#7c5800]">
-              <img src="/assets/figma/88a3e.svg" alt="" className="size-4" />
+              <img src={assetUrl("/assets/figma/88a3e.svg")} alt="" className="size-4" />
               <span>DOORSTEP COVENANT PROTOCOL · CAIRO &amp; GIZA HUBS</span>
             </div>
             <h1 className="font-editorial mt-1 text-[30px] font-bold text-[#013626]">
@@ -78,7 +79,7 @@ export function CheckoutPage() {
               to="/cart"
               className="inline-flex items-center gap-1.5 rounded-full bg-[#f1eee5] px-3 py-1.5 text-[#013626]"
             >
-              <img src="/assets/figma/c7a53.svg" alt="" className="size-4" />
+              <img src={assetUrl("/assets/figma/c7a53.svg")} alt="" className="size-4" />
               <span>1. Cart</span>
             </Link>
             <span className="text-[#717974]">/</span>
@@ -95,7 +96,7 @@ export function CheckoutPage() {
 
         {/* Pilot Banner */}
         <div className="mt-5 flex items-start gap-3 rounded-[12px] bg-[#f1eee5] p-4 shadow-xs">
-          <img src="/assets/figma/89bae.svg" alt="" className="mt-0.5 size-6 shrink-0" />
+          <img src={assetUrl("/assets/figma/89bae.svg")} alt="" className="mt-0.5 size-6 shrink-0" />
           <div>
             <div className="flex flex-wrap items-center gap-2">
               <p className="text-[14px] font-bold text-[#013626]">
@@ -137,7 +138,7 @@ export function CheckoutPage() {
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-3">
                   <div className="flex size-9 items-center justify-center rounded-full bg-[#f7f3ea]">
-                    <img src="/assets/figma/406f8.svg" alt="" className="size-4" />
+                    <img src={assetUrl("/assets/figma/406f8.svg")} alt="" className="size-4" />
                   </div>
                   <div>
                     <h2 className="font-editorial text-[19px] font-bold text-[#013626]">
@@ -147,7 +148,7 @@ export function CheckoutPage() {
                   </div>
                 </div>
                 <span className="inline-flex items-center gap-1.5 rounded-full bg-[#f1eee5] px-3 py-1 text-[12px] font-semibold text-[#013626]">
-                  <img src="/assets/figma/c3b6d.svg" alt="" className="size-3.5" />
+                  <img src={assetUrl("/assets/figma/c3b6d.svg")} alt="" className="size-3.5" />
                   Verified Student
                 </span>
               </div>
@@ -166,7 +167,7 @@ export function CheckoutPage() {
                       className="h-[44px] w-full rounded-[8px] border border-[#e6e2d9] bg-[#fdf9f0] px-3 pr-9 text-[14px]"
                     />
                     <img
-                      src="/assets/figma/50dc1.svg"
+                      src={assetUrl("/assets/figma/50dc1.svg")}
                       alt=""
                       className="absolute right-3 top-3.5 h-[15.75px] w-[12px]"
                     />
@@ -185,7 +186,7 @@ export function CheckoutPage() {
                       className="h-[44px] w-full rounded-[8px] border border-[#e6e2d9] bg-[#fdf9f0] px-3 pr-9 text-[14px]"
                     />
                     <img
-                      src="/assets/figma/5dd3f.svg"
+                      src={assetUrl("/assets/figma/5dd3f.svg")}
                       alt=""
                       className="absolute right-3 top-3.5 size-[15px]"
                     />
@@ -220,7 +221,7 @@ export function CheckoutPage() {
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-3">
                   <div className="flex size-9 items-center justify-center rounded-full bg-[#f7f3ea]">
-                    <img src="/assets/figma/58ab5.svg" alt="" className="size-4" />
+                    <img src={assetUrl("/assets/figma/58ab5.svg")} alt="" className="size-4" />
                   </div>
                   <div>
                     <h2 className="font-editorial text-[19px] font-bold text-[#013626]">
@@ -306,7 +307,7 @@ export function CheckoutPage() {
 
               <div className="mt-4 flex flex-wrap items-center justify-between gap-2 rounded-[10px] bg-[#f7f3ea] px-4 py-2.5 text-[12.5px] font-medium text-[#013626]">
                 <div className="flex items-center gap-2">
-                  <img src="/assets/figma/61126.svg" alt="" className="size-4" />
+                  <img src={assetUrl("/assets/figma/61126.svg")} alt="" className="size-4" />
                   <span>Courier Carrier ({carrier}) · Est. 24h Transit</span>
                 </div>
                 <div className="flex items-center gap-2">
@@ -355,7 +356,7 @@ export function CheckoutPage() {
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-3">
                   <div className="flex size-9 items-center justify-center rounded-full bg-[#f7f3ea]">
-                    <img src="/assets/figma/4a1fb.svg" alt="" className="size-4" />
+                    <img src={assetUrl("/assets/figma/4a1fb.svg")} alt="" className="size-4" />
                   </div>
                   <div>
                     <h2 className="font-editorial text-[19px] font-bold text-[#013626]">
@@ -440,7 +441,7 @@ export function CheckoutPage() {
             <section className="rounded-[16px] bg-white p-6 shadow-xs ring-1 ring-[#e6e2d9]">
               <div className="flex items-center gap-3">
                 <div className="flex size-9 items-center justify-center rounded-full bg-[#f7f3ea]">
-                  <img src="/assets/figma/c329a.svg" alt="" className="size-4" />
+                  <img src={assetUrl("/assets/figma/c329a.svg")} alt="" className="size-4" />
                 </div>
                 <div>
                   <h2 className="font-editorial text-[19px] font-bold text-[#013626]">
@@ -490,7 +491,7 @@ export function CheckoutPage() {
             <div className="rounded-[16px] bg-white p-6 shadow-xs ring-1 ring-[#e6e2d9]">
               <div className="flex items-center justify-between border-b border-[#e6e2d9] pb-3">
                 <div className="flex items-center gap-2">
-                  <img src="/assets/figma/fe951.svg" alt="" className="size-4" />
+                  <img src={assetUrl("/assets/figma/fe951.svg")} alt="" className="size-4" />
                   <h3 className="font-editorial text-[17px] font-bold text-[#013626]">
                     Consignment Staging ({cart.length})
                   </h3>
@@ -505,10 +506,10 @@ export function CheckoutPage() {
                   <div key={item.book.id} className="flex items-start justify-between gap-3">
                     <div className="flex items-start gap-3">
                       <img
-                        src={
+                        src={assetUrl(
                           item.book.coverImage ||
-                          (idx === 0 ? '/assets/figma/f5614.png' : '/assets/figma/0181c.png')
-                        }
+                            (idx === 0 ? '/assets/figma/f5614.png' : '/assets/figma/0181c.png')
+                        )}
                         alt={item.book.title}
                         className="h-14 w-11 rounded-[4px] bg-[#f1eee5] object-cover"
                       />
@@ -540,13 +541,13 @@ export function CheckoutPage() {
                 <div className="flex justify-between">
                   <span className="inline-flex items-center gap-1 text-[#414944]">
                     Peer Courier &amp; Unboxing Grace Period
-                    <img src="/assets/figma/944ac.svg" alt="" className="size-3" />
+                    <img src={assetUrl("/assets/figma/944ac.svg")} alt="" className="size-3" />
                   </span>
                   <span className="font-semibold text-[#013626]">{courierFee}.00 EGP</span>
                 </div>
                 <div className="flex justify-between text-[#1e4d3b]">
                   <span className="inline-flex items-center gap-1">
-                    <img src="/assets/figma/00fb3.svg" alt="" className="size-3.5" />
+                    <img src={assetUrl("/assets/figma/00fb3.svg")} alt="" className="size-3.5" />
                     {voucherApplied
                       ? 'University Discount (10%)'
                       : usePageCredits
@@ -572,7 +573,7 @@ export function CheckoutPage() {
                 disabled={cart.length === 0 || !covenant1 || !covenant2}
                 className="mt-5 flex h-[48px] w-full items-center justify-center gap-2 rounded-[8px] bg-[#1e4d3b] text-[14.5px] font-semibold text-white shadow-sm transition hover:bg-[#013626] disabled:opacity-50"
               >
-                <img src="/assets/figma/3a454.svg" alt="" className="size-4" />
+                <img src={assetUrl("/assets/figma/3a454.svg")} alt="" className="size-4" />
                 <span>Place Order (Cash on Delivery)</span>
               </button>
 
@@ -581,7 +582,7 @@ export function CheckoutPage() {
               </p>
 
               <div className="mt-4 flex items-center gap-2.5 rounded-[8px] bg-[#f1eee5] p-3">
-                <img src="/assets/figma/636ce.svg" alt="" className="size-5 shrink-0" />
+                <img src={assetUrl("/assets/figma/636ce.svg")} alt="" className="size-5 shrink-0" />
                 <div>
                   <p className="text-[12px] font-bold text-[#013626]">
                     FASL Escrow Protection Protocol

@@ -1,3 +1,4 @@
+import { assetUrl } from '../../lib/asset';
 import { useMemo, useState } from 'react';
 import { AdminShell } from '../../components/AdminShell';
 import { useFasl } from '../../context/FaslContext';
@@ -149,7 +150,7 @@ export function AdminUsersPage() {
                 <td className="px-4 py-3.5">
                   <div className="flex items-center gap-3">
                     {u.avatar ? (
-                      <img src={u.avatar} alt={u.name} className="size-9 rounded-full object-cover" />
+                      <img src={assetUrl(u.avatar)} alt={u.name} className="size-9 rounded-full object-cover" />
                     ) : (
                       <span className="flex size-9 items-center justify-center rounded-full bg-[#ece8df] font-bold text-[#013626]">
                         {u.initials}

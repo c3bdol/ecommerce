@@ -1,3 +1,4 @@
+import { assetUrl } from '../lib/asset';
 import type {
   AdminUserRecord,
   BookItem,
@@ -356,14 +357,14 @@ const CURATED_SQL_PRODUCT_META: Record<
   number,
   { category: string; coverImage: string }
 > = {
-  1: { category: 'Fiction & Classics', coverImage: '/assets/covers/sql-1-the-alchemist.svg' },
-  2: { category: 'Fiction & Classics', coverImage: '/assets/covers/sql-2-animal-farm.svg' },
-  3: { category: 'Fiction & Classics', coverImage: '/assets/covers/sql-3-the-kite-runner.svg' },
-  9: { category: 'Science & Medicine', coverImage: '/assets/covers/sql-9-a-brief-history-of-time.svg' },
-  11: { category: 'Science & Medicine', coverImage: '/assets/covers/sql-11-sapiens.svg' },
-  13: { category: 'Self-Development & Business', coverImage: '/assets/covers/sql-13-atomic-habits.svg' },
-  14: { category: 'Self-Development & Business', coverImage: '/assets/covers/sql-14-deep-work.svg' },
-  15: { category: 'Self-Development & Business', coverImage: '/assets/covers/sql-15-the-psychology-of-money.svg' },
+  1: { category: 'Fiction & Classics', coverImage: assetUrl('/assets/covers/sql-1-the-alchemist.svg') },
+  2: { category: 'Fiction & Classics', coverImage: assetUrl('/assets/covers/sql-2-animal-farm.svg') },
+  3: { category: 'Fiction & Classics', coverImage: assetUrl('/assets/covers/sql-3-the-kite-runner.svg') },
+  9: { category: 'Science & Medicine', coverImage: assetUrl('/assets/covers/sql-9-a-brief-history-of-time.svg') },
+  11: { category: 'Science & Medicine', coverImage: assetUrl('/assets/covers/sql-11-sapiens.svg') },
+  13: { category: 'Self-Development & Business', coverImage: assetUrl('/assets/covers/sql-13-atomic-habits.svg') },
+  14: { category: 'Self-Development & Business', coverImage: assetUrl('/assets/covers/sql-14-deep-work.svg') },
+  15: { category: 'Self-Development & Business', coverImage: assetUrl('/assets/covers/sql-15-the-psychology-of-money.svg') },
 };
 
 export function buildSqlBooks(): BookItem[] {

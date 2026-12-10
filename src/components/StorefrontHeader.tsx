@@ -1,3 +1,4 @@
+import { assetUrl } from '../lib/asset';
 import { type FormEvent, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { useFasl } from '../context/FaslContext';
@@ -75,7 +76,7 @@ export function StorefrontHeader() {
         >
           <div className="relative flex w-full items-center">
             <img
-              src="/assets/figma/96c49.svg"
+              src={assetUrl("/assets/figma/96c49.svg")}
               alt=""
               className="pointer-events-none absolute left-[14px] size-[15px]"
             />
@@ -120,7 +121,7 @@ export function StorefrontHeader() {
             aria-label="Shopping Cart"
           >
             <img
-              src="/assets/figma/76891.svg"
+              src={assetUrl("/assets/figma/76891.svg")}
               alt="Cart"
               className="h-[20px] w-[16px]"
             />
@@ -137,7 +138,7 @@ export function StorefrontHeader() {
                 className="flex items-center gap-2 rounded-[10px] py-1 pl-1 pr-2 hover:bg-[#ece8df]/70"
               >
                 <img
-                  src={user.avatar || '/assets/figma/0c421.png'}
+                  src={assetUrl(user.avatar || '/assets/figma/0c421.png')}
                   alt={user.name}
                   referrerPolicy="no-referrer"
                   className="size-[32px] rounded-full object-cover ring-1 ring-[#e6e2d9]"

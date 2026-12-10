@@ -1,3 +1,4 @@
+import { assetUrl } from '../../lib/asset';
 import { useState } from 'react';
 import { AdminShell } from '../../components/AdminShell';
 import { useFasl } from '../../context/FaslContext';
@@ -191,7 +192,7 @@ export function AdminReportsPage() {
                   <div className="mt-2 grid grid-cols-2 gap-2">
                     {activeCase.evidencePhotos.map((ph) => (
                       <div key={ph.label} className="overflow-hidden rounded-[8px] ring-1 ring-[#e6e2d9]">
-                        <img src={ph.src} alt={ph.label} className="h-20 w-full object-cover" />
+                        <img src={assetUrl(ph.src)} alt={ph.label} className="h-20 w-full object-cover" />
                         <p className="bg-white px-2 py-1 font-mono text-[9.5px] font-bold text-[#013626]">
                           {ph.label}
                         </p>

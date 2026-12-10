@@ -1,3 +1,4 @@
+import { assetUrl } from '../lib/asset';
 import { type FormEvent, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useFasl } from '../context/FaslContext';
@@ -54,7 +55,7 @@ export function RegisterPage() {
               ف
             </Link>
             <div className="mt-3 inline-flex items-center gap-1.5 rounded-full bg-[#f7f3ea] px-3 py-1 text-[12px] font-medium text-[#414944]">
-              <img src="/assets/figma/a62c0.svg" alt="" className="size-3.5" />
+              <img src={assetUrl("/assets/figma/a62c0.svg")} alt="" className="size-3.5" />
               <span>Cairo &amp; Giza Literary Exchange</span>
             </div>
             <h1 className="font-editorial mt-3 text-[28px] font-bold text-[#013626]">
@@ -72,7 +73,7 @@ export function RegisterPage() {
               </label>
               <div className="relative mt-1.5">
                 <img
-                  src="/assets/figma/12c55.svg"
+                  src={assetUrl("/assets/figma/12c55.svg")}
                   alt=""
                   className="pointer-events-none absolute left-3.5 top-3.5 size-4"
                 />
@@ -93,13 +94,13 @@ export function RegisterPage() {
                   {t.emailInputLabel}
                 </label>
                 <span className="inline-flex items-center gap-1 rounded-full bg-[#bbeed5]/60 px-2.5 py-0.5 text-[11px] font-semibold text-[#013626]">
-                  <img src="/assets/figma/0cfe1.svg" alt="" className="size-3" />
+                  <img src={assetUrl("/assets/figma/0cfe1.svg")} alt="" className="size-3" />
                   Student Badge Eligible
                 </span>
               </div>
               <div className="relative mt-1.5">
                 <img
-                  src="/assets/figma/f8293.svg"
+                  src={assetUrl("/assets/figma/f8293.svg")}
                   alt=""
                   className="pointer-events-none absolute left-3.5 top-3.5 size-4"
                 />
@@ -112,7 +113,7 @@ export function RegisterPage() {
                 />
               </div>
               <p className="mt-1 flex items-center gap-1 text-[11.5px] text-[#717974]">
-                <img src="/assets/figma/10565.svg" alt="" className="size-3" />
+                <img src={assetUrl("/assets/figma/10565.svg")} alt="" className="size-3" />
                 <span>Using an .edu.eg email waives your first 3 campus courier handoffs.</span>
               </p>
             </div>
@@ -135,7 +136,7 @@ export function RegisterPage() {
                 />
               </div>
               <p className="mt-1 flex items-center gap-1 text-[11.5px] text-[#717974]">
-                <img src="/assets/figma/854d0.svg" alt="" className="size-3.5" />
+                <img src={assetUrl("/assets/figma/854d0.svg")} alt="" className="size-3.5" />
                 <span>Courier verification SMS &amp; OTP will be dispatched before doorstep inspection.</span>
               </p>
             </div>
@@ -146,7 +147,7 @@ export function RegisterPage() {
               </label>
               <div className="relative mt-1.5">
                 <img
-                  src="/assets/figma/4a850.svg"
+                  src={assetUrl("/assets/figma/4a850.svg")}
                   alt=""
                   className="pointer-events-none absolute left-3.5 top-3.5 size-4"
                 />
@@ -162,7 +163,7 @@ export function RegisterPage() {
                   <option>AUC New Cairo Locker Hub</option>
                 </select>
                 <img
-                  src="/assets/figma/9dbf2.svg"
+                  src={assetUrl("/assets/figma/9dbf2.svg")}
                   alt=""
                   className="pointer-events-none absolute right-3.5 top-4 size-3"
                 />
@@ -174,7 +175,7 @@ export function RegisterPage() {
                 <label className="text-[12.5px] font-semibold text-[#013626]">Password</label>
                 <div className="relative mt-1.5">
                   <img
-                    src="/assets/figma/e609e.svg"
+                    src={assetUrl("/assets/figma/e609e.svg")}
                     alt=""
                     className="pointer-events-none absolute left-3 top-3.5 size-4"
                   />
@@ -191,7 +192,7 @@ export function RegisterPage() {
                 <label className="text-[12.5px] font-semibold text-[#013626]">Confirm Password</label>
                 <div className="relative mt-1.5">
                   <img
-                    src="/assets/figma/d2f90.svg"
+                    src={assetUrl("/assets/figma/d2f90.svg")}
                     alt=""
                     className="pointer-events-none absolute left-3 top-3.5 size-4"
                   />
@@ -235,7 +236,7 @@ export function RegisterPage() {
                 <span>
                   Allow 1:1 peer swap proposals on my public bookshelf{' '}
                   <span className="ml-1 inline-flex items-center gap-1 rounded bg-[#ffdea8] px-1.5 py-0.5 text-[10.5px] font-bold text-[#6f4e00]">
-                    <img src="/assets/figma/7af54.svg" alt="" className="size-2.5" />
+                    <img src={assetUrl("/assets/figma/7af54.svg")} alt="" className="size-2.5" />
                     Swaps
                   </span>
                 </span>
@@ -246,7 +247,7 @@ export function RegisterPage() {
             <div className="flex items-center justify-between rounded-[12px] bg-[#fdf4df] p-3.5 ring-1 ring-[#fdbf40]/40">
               <div className="flex items-center gap-3">
                 <div className="flex size-9 items-center justify-center rounded-[8px] bg-[#fdbf40]">
-                  <img src="/assets/figma/e6a68.svg" alt="" className="size-4" />
+                  <img src={assetUrl("/assets/figma/e6a68.svg")} alt="" className="size-4" />
                 </div>
                 <div>
                   <p className="text-[13.5px] font-bold text-[#013626]">Welcome Reader Bonus</p>
@@ -266,7 +267,7 @@ export function RegisterPage() {
               className="mt-1 flex h-[46px] w-full items-center justify-center gap-2 rounded-[10px] bg-[#1e4d3b] text-[15px] font-semibold text-white transition hover:bg-[#013626] disabled:opacity-60"
             >
               <span>{submitting ? t.creatingAccount : t.createAccountBtn}</span>
-              <img src="/assets/figma/77060.svg" alt="" className="size-3.5" />
+              <img src={assetUrl("/assets/figma/77060.svg")} alt="" className="size-3.5" />
             </button>
           </form>
         </div>
@@ -280,15 +281,15 @@ export function RegisterPage() {
           </p>
           <div className="mt-2.5 flex flex-wrap items-center justify-center gap-4 text-[11.5px] text-[#717974]">
             <span className="inline-flex items-center gap-1">
-              <img src="/assets/figma/36d96.svg" alt="" className="size-3" />
+              <img src={assetUrl("/assets/figma/36d96.svg")} alt="" className="size-3" />
               100% Genuine Print
             </span>
             <span className="inline-flex items-center gap-1">
-              <img src="/assets/figma/48814.svg" alt="" className="size-3" />
+              <img src={assetUrl("/assets/figma/48814.svg")} alt="" className="size-3" />
               Zero-Waste Bookshelf
             </span>
             <span className="inline-flex items-center gap-1">
-              <img src="/assets/figma/41d82.svg" alt="" className="size-3" />
+              <img src={assetUrl("/assets/figma/41d82.svg")} alt="" className="size-3" />
               Nile Scholars
             </span>
           </div>

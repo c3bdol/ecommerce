@@ -1,3 +1,4 @@
+import { assetUrl } from '../lib/asset';
 import { type FormEvent, useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import { AccountSubNav } from '../components/AccountSubNav';
@@ -138,7 +139,7 @@ export function CreateExchangeOfferPage() {
 
               <div className="mt-4 flex gap-4">
                 <img
-                  src={targetBook.coverImage || '/assets/figma/05d99.png'}
+                  src={assetUrl(targetBook.coverImage || '/assets/figma/05d99.png')}
                   alt={targetBook.title}
                   className="h-44 w-32 shrink-0 rounded-[8px] object-cover shadow-sm"
                 />
@@ -182,12 +183,12 @@ export function CreateExchangeOfferPage() {
                     </p>
                   </div>
                 </div>
-                <img src="/assets/figma/11500.svg" alt="" className="size-4" />
+                <img src={assetUrl("/assets/figma/11500.svg")} alt="" className="size-4" />
               </div>
 
               <div className="mt-4 rounded-[12px] bg-[#013626] p-4 text-[12px] text-[#d5e5dc]">
                 <div className="flex items-center gap-2 font-bold text-white">
-                  <img src="/assets/figma/ad968.svg" alt="" className="size-4" />
+                  <img src={assetUrl("/assets/figma/ad968.svg")} alt="" className="size-4" />
                   <span>FASL Escrow Guarantees</span>
                 </div>
                 <ul className="mt-2 flex flex-col gap-1.5">

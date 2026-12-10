@@ -1,3 +1,4 @@
+import { assetUrl } from '../lib/asset';
 import type { BookItem } from '../types/fasl';
 
 interface BookCoverArtProps {
@@ -75,7 +76,7 @@ export function BookCoverArt({
     return (
       <div className={`relative overflow-hidden rounded-[8px] bg-[#f1eee5] ${className}`}>
         <img
-          src={coverImage}
+          src={assetUrl(coverImage)}
           alt={title}
           className="h-full w-full object-cover"
         />

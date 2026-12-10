@@ -1,5 +1,6 @@
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
 import { FaslProvider, useFasl } from './context/FaslContext';
+import { ROUTER_BASENAME } from './lib/asset';
 import { AdminDashboardPage } from './pages/admin/AdminDashboardPage';
 import { AdminListingsPage } from './pages/admin/AdminListingsPage';
 import { AdminOrdersPage } from './pages/admin/AdminOrdersPage';
@@ -33,11 +34,11 @@ function GlobalOverlays() {
 }
 
 /**
- * Vite's base for this deployment ("/ecommerce/", or "/" at a domain root).
- * Router links and asset URLs must both be rooted here, otherwise navigating
- * away from the entry page lands on github.io/browse — a different site.
+ * Router basename = Vite base ("/ecommerce", or "/" at a domain root).
+ * Without it the router treats the project path as a route, falls through to
+ * the catch-all, and rewrites the URL to github.io/browse — a different site.
  */
-const BASENAME = import.meta.env.BASE_URL.replace(/\/$/, '') || '/';
+const BASENAME = ROUTER_BASENAME;
 
 export function App() {
   return (

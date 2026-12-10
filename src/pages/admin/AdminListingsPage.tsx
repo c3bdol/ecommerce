@@ -1,3 +1,4 @@
+import { assetUrl } from '../../lib/asset';
 import { useState } from 'react';
 import { AdminShell } from '../../components/AdminShell';
 import { useFasl } from '../../context/FaslContext';
@@ -20,7 +21,7 @@ export function AdminListingsPage() {
       price: '420 EGP',
       condition: 'Loose folios & spine tape',
       status: 'Auto-quarantined',
-      thumb: '/assets/figma/a0ee6.png',
+      thumb: assetUrl('/assets/figma/a0ee6.png'),
     },
     ...books.map((b) => ({
       id: b.id,
@@ -34,7 +35,7 @@ export function AdminListingsPage() {
       price: `${b.priceEgp} EGP`,
       condition: b.conditionNote.slice(0, 42) + '...',
       status: b.listingStatus || 'Active',
-      thumb: b.coverImage || '/assets/figma/a0ee6.png',
+      thumb: b.coverImage || assetUrl('/assets/figma/a0ee6.png'),
     })),
   ];
 
@@ -126,7 +127,7 @@ export function AdminListingsPage() {
                   <td className="px-4 py-3.5">
                     <div className="flex items-center gap-3">
                       <img
-                        src={item.thumb}
+                        src={assetUrl(item.thumb)}
                         alt={item.title}
                         className="h-12 w-10 rounded object-cover ring-1 ring-[#e6e2d9]"
                       />
@@ -211,7 +212,7 @@ export function AdminListingsPage() {
 
         <div className="mt-5 grid grid-cols-1 gap-4 md:grid-cols-3">
           <div className="overflow-hidden rounded-[12px] bg-[#f7f3ea] ring-1 ring-[#e6e2d9]">
-            <img src="/assets/figma/a0ee6.png" alt="OCR" className="h-40 w-full object-cover" />
+            <img src={assetUrl("/assets/figma/a0ee6.png")} alt="OCR" className="h-40 w-full object-cover" />
             <div className="p-3.5">
               <p className="text-[13px] font-bold text-[#013626]">Front Cover &amp; OCR Mismatch</p>
               <p className="mt-1 text-[12px] text-[#414944]">
@@ -221,7 +222,7 @@ export function AdminListingsPage() {
           </div>
 
           <div className="overflow-hidden rounded-[12px] bg-[#f7f3ea] ring-1 ring-[#e6e2d9]">
-            <img src="/assets/figma/bbfae.png" alt="Spine" className="h-40 w-full object-cover" />
+            <img src={assetUrl("/assets/figma/bbfae.png")} alt="Spine" className="h-40 w-full object-cover" />
             <div className="p-3.5">
               <p className="text-[13px] font-bold text-[#013626]">Spine, Folios &amp; Damage</p>
               <p className="mt-1 text-[12px] text-[#414944]">

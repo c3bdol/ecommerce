@@ -1,3 +1,4 @@
+import { assetUrl } from '../lib/asset';
 import { useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { BookCoverArt } from '../components/BookCoverArt';
@@ -100,7 +101,7 @@ export function BrowseBooksPage() {
 
           <div className="flex items-center gap-4 rounded-[12px] bg-white px-4 py-3 shadow-xs ring-1 ring-[#e6e2d9]">
             <div className="flex size-10 items-center justify-center rounded-[10px] bg-[#ece8df]">
-              <img src="/assets/figma/3ee35.svg" alt="" className="size-5" />
+              <img src={assetUrl("/assets/figma/3ee35.svg")} alt="" className="size-5" />
             </div>
             <div>
               <p className="text-[11px] font-medium text-[#717974]">{t.activeCatalog}</p>
@@ -122,7 +123,7 @@ export function BrowseBooksPage() {
         <div className="mt-5 flex flex-wrap items-center justify-between gap-3 rounded-[12px] bg-white p-3 shadow-xs ring-1 ring-[#e6e2d9]">
           <div className="relative flex-1 min-w-[240px]">
             <img
-              src="/assets/figma/96c49.svg"
+              src={assetUrl("/assets/figma/96c49.svg")}
               alt=""
               className="pointer-events-none absolute left-3.5 top-1/2 size-4 -translate-y-1/2"
             />
@@ -346,7 +347,7 @@ export function BrowseBooksPage() {
                               wished ? 'bg-[#fdbf40]' : 'bg-white/90'
                             }`}
                           >
-                            <img src="/assets/figma/394d4.svg" alt="" className="size-4" />
+                            <img src={assetUrl("/assets/figma/394d4.svg")} alt="" className="size-4" />
                           </button>
                         </div>
 

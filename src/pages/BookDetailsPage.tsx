@@ -1,3 +1,4 @@
+import { assetUrl } from '../lib/asset';
 import { useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { BookCoverArt } from '../components/BookCoverArt';
@@ -45,9 +46,9 @@ export function BookDetailsPage() {
       ? book.photos
       : [
           book.coverImage || '',
-          '/assets/figma/e93c2.png',
-          '/assets/figma/882dd.png',
-          '/assets/figma/6497c.png',
+          assetUrl('/assets/figma/e93c2.png'),
+          assetUrl('/assets/figma/882dd.png'),
+          assetUrl('/assets/figma/6497c.png'),
         ];
 
   const wished = wishlistIds.includes(book.id);
@@ -86,11 +87,11 @@ export function BookDetailsPage() {
 
           <div className="flex items-center gap-2">
             <span className="inline-flex items-center gap-1.5 rounded-full bg-[#bbeed5] px-3 py-1 text-[12px] font-semibold text-[#013626]">
-              <img src="/assets/figma/89af3.svg" alt="" className="size-3.5" />
+              <img src={assetUrl("/assets/figma/89af3.svg")} alt="" className="size-3.5" />
               {t.doorstepVerified}
             </span>
             <span className="inline-flex items-center gap-1.5 rounded-full bg-[#ece8df] px-3 py-1 text-[12px] font-medium text-[#414944]">
-              <img src="/assets/figma/92ef3.svg" alt="" className="size-3.5" />
+              <img src={assetUrl("/assets/figma/92ef3.svg")} alt="" className="size-3.5" />
               {book.hub}
             </span>
           </div>
@@ -104,7 +105,7 @@ export function BookDetailsPage() {
               <div className="relative aspect-[4/4.3] overflow-hidden rounded-[12px] bg-[#f1eee5]">
                 {mainPhotoSrc ? (
                   <img
-                    src={mainPhotoSrc}
+                    src={assetUrl(mainPhotoSrc)}
                     alt={book.title}
                     className="h-full w-full object-cover"
                   />
@@ -120,7 +121,7 @@ export function BookDetailsPage() {
                 )}
                 <div className="absolute left-3 top-3 flex flex-col gap-1.5">
                   <span className="inline-flex items-center gap-1 rounded-full bg-[#bbeed5] px-2.5 py-1 text-[11.5px] font-bold text-[#013626] shadow-xs">
-                    <img src="/assets/figma/bdb65.svg" alt="" className="size-3.5" />
+                    <img src={assetUrl("/assets/figma/bdb65.svg")} alt="" className="size-3.5" />
                     Condition: {book.conditionGrade}
                   </span>
                   <span className="rounded-md bg-[#31302b]/80 px-2 py-0.5 text-[10.5px] font-mono text-white">
@@ -136,19 +137,19 @@ export function BookDetailsPage() {
                       wished ? 'bg-[#fdbf40]' : 'bg-[#fdf9f0]/90'
                     }`}
                   >
-                    <img src="/assets/figma/f03e3.svg" alt="Wishlist" className="size-4" />
+                    <img src={assetUrl("/assets/figma/f03e3.svg")} alt="Wishlist" className="size-4" />
                   </button>
                   <button
                     type="button"
                     onClick={() => showToast('Listing link copied to clipboard')}
                     className="flex size-9 items-center justify-center rounded-full bg-[#fdf9f0]/90 shadow-xs"
                   >
-                    <img src="/assets/figma/e2c87.svg" alt="Share" className="size-4" />
+                    <img src={assetUrl("/assets/figma/e2c87.svg")} alt="Share" className="size-4" />
                   </button>
                 </div>
 
                 <div className="absolute bottom-3 right-3 flex items-center gap-1.5 rounded-md bg-[#31302b]/80 px-2.5 py-1 text-[11px] font-medium text-white">
-                  <img src="/assets/figma/560a5.svg" alt="" className="size-3.5" />
+                  <img src={assetUrl("/assets/figma/560a5.svg")} alt="" className="size-3.5" />
                   <span>{activePhotoIdx + 1} / 4 Physical Photos</span>
                 </div>
               </div>
@@ -168,7 +169,7 @@ export function BookDetailsPage() {
                   >
                     {galleryPhotos[idx] ? (
                       <img
-                        src={galleryPhotos[idx]}
+                        src={assetUrl(galleryPhotos[idx])}
                         alt={label}
                         className="h-16 w-full object-cover"
                       />
@@ -196,7 +197,7 @@ export function BookDetailsPage() {
               <div className="flex items-center justify-between text-[11px] font-bold uppercase tracking-[0.5px] text-[#717974]">
                 <span>BOOK RECIRCULATOR &amp; OWNER</span>
                 <span className="inline-flex items-center gap-1 text-[#013626]">
-                  <img src="/assets/figma/9953c.svg" alt="" className="size-3.5" />
+                  <img src={assetUrl("/assets/figma/9953c.svg")} alt="" className="size-3.5" />
                   Faculty Verified
                 </span>
               </div>
@@ -207,7 +208,7 @@ export function BookDetailsPage() {
                     {sellerInitials}
                   </div>
                   <span className="absolute -bottom-1 -right-1 flex size-5 items-center justify-center rounded-full bg-[#013626]">
-                    <img src="/assets/figma/aca00.svg" alt="" className="size-3" />
+                    <img src={assetUrl("/assets/figma/aca00.svg")} alt="" className="size-3" />
                   </span>
                 </div>
                 <div>
@@ -227,7 +228,7 @@ export function BookDetailsPage() {
               </div>
 
               <div className="mt-4 flex items-center gap-3 rounded-[8px] bg-[#f7f3ea] p-3">
-                <img src="/assets/figma/0f83b.svg" alt="" className="size-5 shrink-0" />
+                <img src={assetUrl("/assets/figma/0f83b.svg")} alt="" className="size-5 shrink-0" />
                 <div>
                   <p className="text-[12.5px] font-semibold text-[#013626]">
                     Ships within 24h via {book.hub}
@@ -244,7 +245,7 @@ export function BookDetailsPage() {
                   onClick={() => showToast(`Opened chat thread with ${book.sellerName}`)}
                   className="inline-flex items-center gap-1.5 font-semibold text-[#013626] hover:underline"
                 >
-                  <img src="/assets/figma/aa83b.svg" alt="" className="size-4" />
+                  <img src={assetUrl("/assets/figma/aa83b.svg")} alt="" className="size-4" />
                   <span>Chat with {book.sellerName.split(' ')[0]}</span>
                 </button>
                 <Link
@@ -252,14 +253,14 @@ export function BookDetailsPage() {
                   className="inline-flex items-center gap-1 font-medium text-[#414944] hover:text-[#013626]"
                 >
                   <span>View seller&apos;s other 6 books</span>
-                  <img src="/assets/figma/755f3.svg" alt="" className="h-2.5 w-1.5" />
+                  <img src={assetUrl("/assets/figma/755f3.svg")} alt="" className="h-2.5 w-1.5" />
                 </Link>
               </div>
             </div>
 
             {/* 15-Minute Handshake */}
             <div className="flex items-start gap-3 rounded-[14px] bg-[#f1eee5] p-4 shadow-xs">
-              <img src="/assets/figma/be5eb.svg" alt="" className="mt-0.5 size-6 shrink-0" />
+              <img src={assetUrl("/assets/figma/be5eb.svg")} alt="" className="mt-0.5 size-6 shrink-0" />
               <div>
                 <p className="text-[13.5px] font-bold text-[#013626]">
                   The FASL 15-Minute Handshake
@@ -281,7 +282,7 @@ export function BookDetailsPage() {
                   {book.category}
                 </span>
                 <span className="inline-flex items-center gap-1 rounded-full bg-[rgba(255,222,168,0.5)] px-3 py-0.5 text-[11.5px] font-semibold text-[#6f4e00]">
-                  <img src="/assets/figma/2bdda.svg" alt="" className="size-3.5" />
+                  <img src={assetUrl("/assets/figma/2bdda.svg")} alt="" className="size-3.5" />
                   In High Demand (Ain Shams &amp; AUC)
                 </span>
               </div>
@@ -296,19 +297,19 @@ export function BookDetailsPage() {
               {/* Publication Meta Ribbon */}
               <div className="mt-4 grid grid-cols-1 gap-2 rounded-[10px] bg-[#f7f3ea] p-3.5 text-[12.5px] text-[#414944] sm:grid-cols-2">
                 <div className="flex items-center gap-2">
-                  <img src="/assets/figma/da247.svg" alt="" className="size-4" />
+                  <img src={assetUrl("/assets/figma/da247.svg")} alt="" className="size-4" />
                   <span>{book.publisher}</span>
                 </div>
                 <div className="flex items-center gap-2">
-                  <img src="/assets/figma/9a8ab.svg" alt="" className="size-4" />
+                  <img src={assetUrl("/assets/figma/9a8ab.svg")} alt="" className="size-4" />
                   <span>{book.pages} Pages · {book.edition}</span>
                 </div>
                 <div className="flex items-center gap-2">
-                  <img src="/assets/figma/f4911.svg" alt="" className="size-4" />
+                  <img src={assetUrl("/assets/figma/f4911.svg")} alt="" className="size-4" />
                   <span>{book.language} Edition</span>
                 </div>
                 <div className="flex items-center gap-2">
-                  <img src="/assets/figma/72e00.svg" alt="" className="size-4" />
+                  <img src={assetUrl("/assets/figma/72e00.svg")} alt="" className="size-4" />
                   <span>ISBN: {book.isbn}</span>
                 </div>
               </div>
@@ -333,7 +334,7 @@ export function BookDetailsPage() {
                 </div>
 
                 <div className="flex items-center gap-2 rounded-[10px] bg-[#ffdea8] px-3.5 py-2">
-                  <img src="/assets/figma/3be14.svg" alt="" className="size-5" />
+                  <img src={assetUrl("/assets/figma/3be14.svg")} alt="" className="size-5" />
                   <div>
                     <p className="text-[12.5px] font-bold text-[#6f4e00]">
                       +{book.pageCredits} Page Credits Earned
@@ -347,7 +348,7 @@ export function BookDetailsPage() {
               <div className="mt-5 rounded-[12px] bg-[#f7f3ea] p-4">
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <span className="inline-flex items-center gap-1.5 rounded-full bg-[#bbeed5] px-2.5 py-0.5 text-[12px] font-bold text-[#013626]">
-                    <img src="/assets/figma/d9783.svg" alt="" className="size-3.5" />
+                    <img src={assetUrl("/assets/figma/d9783.svg")} alt="" className="size-3.5" />
                     {book.conditionGrade}
                   </span>
                   <span className="text-[11.5px] text-[#717974]">
@@ -357,7 +358,7 @@ export function BookDetailsPage() {
 
                 <div className="mt-3 rounded-[8px] bg-white p-3.5">
                   <div className="flex items-center gap-2 text-[12.5px] font-bold text-[#013626]">
-                    <img src="/assets/figma/9ff10.svg" alt="" className="size-4" />
+                    <img src={assetUrl("/assets/figma/9ff10.svg")} alt="" className="size-4" />
                     <span>Seller&apos;s Inspection Field Note:</span>
                   </div>
                   <p className="mt-1.5 text-[13.5px] italic leading-[21px] text-[#414944]">
@@ -391,7 +392,7 @@ export function BookDetailsPage() {
                   }}
                   className="flex h-[48px] w-full items-center justify-center gap-2 rounded-[12px] bg-[#013626] text-[15.5px] font-semibold text-white shadow-sm transition hover:bg-[#1e4d3b]"
                 >
-                  <img src="/assets/figma/a4a02.svg" alt="" className="size-4" />
+                  <img src={assetUrl("/assets/figma/a4a02.svg")} alt="" className="size-4" />
                   <span>Add to Cart (Pay {book.priceEgp} EGP on Delivery)</span>
                 </button>
 
@@ -400,7 +401,7 @@ export function BookDetailsPage() {
                     to={`/exchanges/new?target=${book.id}`}
                     className="flex h-[44px] items-center justify-center gap-2 rounded-[10px] border border-[#e6e2d9] bg-white text-[14px] font-semibold text-[#013626] hover:bg-[#f7f3ea]"
                   >
-                    <img src="/assets/figma/c94c4.svg" alt="" className="size-4" />
+                    <img src={assetUrl("/assets/figma/c94c4.svg")} alt="" className="size-4" />
                     <span>Propose a 1:1 Book Swap</span>
                   </Link>
                   <button
@@ -411,7 +412,7 @@ export function BookDetailsPage() {
                     }}
                     className="flex h-[44px] items-center justify-center gap-2 rounded-[10px] bg-[#fdbf40] text-[14px] font-bold text-[#5e4200] hover:brightness-105"
                   >
-                    <img src="/assets/figma/7e1a1.svg" alt="" className="size-4" />
+                    <img src={assetUrl("/assets/figma/7e1a1.svg")} alt="" className="size-4" />
                     <span>Use 40 Page Credits</span>
                   </button>
                 </div>
@@ -420,7 +421,7 @@ export function BookDetailsPage() {
               {/* Safe Recirculation Guarantees */}
               <div className="mt-5 flex flex-col gap-2.5 rounded-[12px] bg-[rgba(236,232,223,0.6)] p-4 text-[12.5px] text-[#414944]">
                 <div className="flex items-start gap-2.5">
-                  <img src="/assets/figma/aaaeb.svg" alt="" className="mt-0.5 size-4 shrink-0" />
+                  <img src={assetUrl("/assets/figma/aaaeb.svg")} alt="" className="mt-0.5 size-4 shrink-0" />
                   <p>
                     <strong className="text-[#013626]">Doorstep Physical Inspection:</strong> Courier
                     waits 15 minutes while you review page margins and binding before releasing
@@ -428,7 +429,7 @@ export function BookDetailsPage() {
                   </p>
                 </div>
                 <div className="flex items-start gap-2.5">
-                  <img src="/assets/figma/b3d56.svg" alt="" className="mt-0.5 size-4 shrink-0" />
+                  <img src={assetUrl("/assets/figma/b3d56.svg")} alt="" className="mt-0.5 size-4 shrink-0" />
                   <p>
                     <strong className="text-[#013626]">72-Hour Return &amp; Dispute Escrow:</strong>{' '}
                     Full refund protection if the edition, binding, or clean margins do not match
@@ -436,7 +437,7 @@ export function BookDetailsPage() {
                   </p>
                 </div>
                 <div className="flex items-start gap-2.5">
-                  <img src="/assets/figma/6879e.svg" alt="" className="mt-0.5 size-4 shrink-0" />
+                  <img src={assetUrl("/assets/figma/6879e.svg")} alt="" className="mt-0.5 size-4 shrink-0" />
                   <p>
                     <strong className="text-[#013626]">Consolidated Cairo &amp; Giza Shipping:</strong>{' '}
                     Flat 45 EGP door-to-door handoff across Maadi, Zamalek, Dokki, Heliopolis, and
@@ -487,7 +488,7 @@ export function BookDetailsPage() {
                 <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2">
                   <div className="rounded-[12px] bg-[#f7f3ea] p-4">
                     <div className="flex items-center gap-2 font-bold text-[#013626]">
-                      <img src="/assets/figma/1d5c5.svg" alt="" className="size-4" />
+                      <img src={assetUrl("/assets/figma/1d5c5.svg")} alt="" className="size-4" />
                       <span>Core Edition Highlights</span>
                     </div>
                     <ul className="mt-2.5 list-disc pl-5 text-[13.5px] leading-[22px] text-[#414944]">
@@ -498,7 +499,7 @@ export function BookDetailsPage() {
                   </div>
                   <div className="rounded-[12px] bg-[#f7f3ea] p-4">
                     <div className="flex items-center gap-2 font-bold text-[#013626]">
-                      <img src="/assets/figma/56d32.svg" alt="" className="size-4" />
+                      <img src={assetUrl("/assets/figma/56d32.svg")} alt="" className="size-4" />
                       <span>Academic Course Alignment</span>
                     </div>
                     <ul className="mt-2.5 list-disc pl-5 text-[13.5px] leading-[22px] text-[#414944]">
@@ -654,7 +655,7 @@ export function BookDetailsPage() {
               className="inline-flex items-center gap-1.5 text-[13.5px] font-semibold text-[#1e4d3b] hover:underline"
             >
               <span>Explore All Books</span>
-              <img src="/assets/figma/53da5.svg" alt="" className="size-3" />
+              <img src={assetUrl("/assets/figma/53da5.svg")} alt="" className="size-3" />
             </Link>
           </div>
 
@@ -684,7 +685,7 @@ export function BookDetailsPage() {
                   </Link>
                   <p className="text-[12px] text-[#717974] line-clamp-1">{rel.author}</p>
                   <p className="mt-1 flex items-center gap-1 text-[11.5px] text-[#717974]">
-                    <img src="/assets/figma/958e8.svg" alt="" className="size-3" />
+                    <img src={assetUrl("/assets/figma/958e8.svg")} alt="" className="size-3" />
                     <span>{rel.hub}</span>
                   </p>
                 </div>

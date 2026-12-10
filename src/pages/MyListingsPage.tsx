@@ -1,3 +1,4 @@
+import { assetUrl } from '../lib/asset';
 import { useMemo, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { AccountSubNav } from '../components/AccountSubNav';
@@ -68,7 +69,7 @@ export function MyListingsPage() {
             to="/sell"
             className="inline-flex h-[44px] shrink-0 items-center gap-2 rounded-[8px] bg-[#1e4d3b] px-5 text-[14px] font-semibold text-white shadow-xs hover:bg-[#013626]"
           >
-            <img src="/assets/figma/212db.svg" alt="" className="size-4" />
+            <img src={assetUrl("/assets/figma/212db.svg")} alt="" className="size-4" />
             <span>{t.newListingBtn}</span>
           </Link>
         </div>
@@ -80,28 +81,28 @@ export function MyListingsPage() {
               label: 'Active Market Value',
               val: `${activeValue} EGP`,
               sub: `Across ${activeBooks.length} live ${activeBooks.length === 1 ? 'listing' : 'listings'}`,
-              icon: '/assets/figma/4a1fb.svg',
+              icon: assetUrl('/assets/figma/4a1fb.svg'),
             },
             {
               label: 'Reader Inquiries',
               val: String(totalViews),
               badge: totalViews > 0 ? 'Live views' : undefined,
               sub: `${totalSaves} reader bookmark saves`,
-              icon: '/assets/figma/79fee.svg',
+              icon: assetUrl('/assets/figma/79fee.svg'),
             },
             {
               label: 'Pending Exchange',
               val: String(inExchangeCount),
               sub: user.university,
               highlight: inExchangeCount > 0 ? 'Volume reserved' : 'No active locks',
-              icon: '/assets/figma/d20cc.svg',
+              icon: assetUrl('/assets/figma/d20cc.svg'),
             },
             {
               label: 'Recirculated Success',
               val: String(soldBooks.length),
               sub: `${soldValue} EGP collected & credited`,
               highlight: soldBooks.length > 0 ? 'Volume sold' : 'Ready to sell',
-              icon: '/assets/figma/fe55d.svg',
+              icon: assetUrl('/assets/figma/fe55d.svg'),
             },
           ].map((kpi) => (
             <div
@@ -110,7 +111,7 @@ export function MyListingsPage() {
             >
               <div className="flex items-center justify-between text-[12px] font-medium text-[#717974]">
                 <span>{kpi.label}</span>
-                <img src={kpi.icon} alt="" className="size-4" />
+                <img src={assetUrl(kpi.icon)} alt="" className="size-4" />
               </div>
               <div className="mt-2 flex items-baseline gap-2">
                 <span className="text-[24px] font-bold text-[#013626]">{kpi.val}</span>
@@ -147,7 +148,7 @@ export function MyListingsPage() {
 
           <div className="relative w-full sm:w-64">
             <img
-              src="/assets/figma/b6fd1.svg"
+              src={assetUrl("/assets/figma/b6fd1.svg")}
               alt=""
               className="pointer-events-none absolute left-3 top-3 size-3.5"
             />
@@ -188,7 +189,7 @@ export function MyListingsPage() {
                   <div>
                     <div className="flex flex-wrap items-center gap-2">
                       <span className="inline-flex items-center gap-1 rounded-full bg-[#bbeed5] px-2.5 py-0.5 text-[11px] font-bold text-[#013626]">
-                        <img src="/assets/figma/39912.svg" alt="" className="size-3" />
+                        <img src={assetUrl("/assets/figma/39912.svg")} alt="" className="size-3" />
                         {book.conditionGrade}
                       </span>
                       <span
@@ -208,7 +209,7 @@ export function MyListingsPage() {
                       </span>
                       {book.swapEligible && !isSold && (
                         <span className="inline-flex items-center gap-1 rounded-full bg-[#ffdea8] px-2.5 py-0.5 text-[11px] font-bold text-[#6f4e00]">
-                          <img src="/assets/figma/de9b4.svg" alt="" className="size-3" />
+                          <img src={assetUrl("/assets/figma/de9b4.svg")} alt="" className="size-3" />
                           Direct COD + 1:1 Swap
                         </span>
                       )}
@@ -223,15 +224,15 @@ export function MyListingsPage() {
 
                     <div className="mt-2 flex flex-wrap items-center gap-4 text-[12px] text-[#717974]">
                       <span className="inline-flex items-center gap-1">
-                        <img src="/assets/figma/c85b4.svg" alt="" className="size-3.5" />
+                        <img src={assetUrl("/assets/figma/c85b4.svg")} alt="" className="size-3.5" />
                         Listed {book.listedAgo || '2 days ago'}
                       </span>
                       <span className="inline-flex items-center gap-1">
-                        <img src="/assets/figma/45602.svg" alt="" className="size-3.5" />
+                        <img src={assetUrl("/assets/figma/45602.svg")} alt="" className="size-3.5" />
                         {book.views || 48} views
                       </span>
                       <span className="inline-flex items-center gap-1">
-                        <img src="/assets/figma/ee924.svg" alt="" className="size-3.5" />
+                        <img src={assetUrl("/assets/figma/ee924.svg")} alt="" className="size-3.5" />
                         {book.saves || 6} saves
                       </span>
                     </div>
@@ -275,7 +276,7 @@ export function MyListingsPage() {
                           className="inline-flex items-center gap-1.5 rounded-[8px] bg-[#013626] px-4 py-2 text-[12.5px] font-semibold text-white"
                         >
                           <span>View Exchange Offer</span>
-                          <img src="/assets/figma/f3113.svg" alt="" className="size-3" />
+                          <img src={assetUrl("/assets/figma/f3113.svg")} alt="" className="size-3" />
                         </Link>
                       ) : isSold ? (
                         <>
@@ -284,14 +285,14 @@ export function MyListingsPage() {
                             onClick={() => showToast(`Opened Instapay receipt for ${book.title}`)}
                             className="inline-flex items-center gap-1.5 rounded-[8px] bg-[#f7f3ea] px-3 py-1.5 text-[12.5px] font-semibold text-[#013626] ring-1 ring-[#e6e2d9]"
                           >
-                            <img src="/assets/figma/783af.svg" alt="" className="size-3.5" />
+                            <img src={assetUrl("/assets/figma/783af.svg")} alt="" className="size-3.5" />
                             <span>View Receipt</span>
                           </button>
                           <Link
                             to="/sell"
                             className="inline-flex items-center gap-1.5 rounded-[8px] bg-[#013626] px-3.5 py-1.5 text-[12.5px] font-semibold text-white"
                           >
-                            <img src="/assets/figma/c2afe.svg" alt="" className="size-3.5" />
+                            <img src={assetUrl("/assets/figma/c2afe.svg")} alt="" className="size-3.5" />
                             <span>Re-list Similar Copy</span>
                           </Link>
                         </>
@@ -302,7 +303,7 @@ export function MyListingsPage() {
                             onClick={() => navigate(`/sell?edit=${book.id}`)}
                             className="inline-flex items-center gap-1.5 rounded-[8px] bg-white px-3 py-1.5 text-[12.5px] font-semibold text-[#013626] ring-1 ring-[#e6e2d9] hover:bg-[#f7f3ea]"
                           >
-                            <img src="/assets/figma/3cefe.svg" alt="" className="size-3.5" />
+                            <img src={assetUrl("/assets/figma/3cefe.svg")} alt="" className="size-3.5" />
                             <span>Edit Listing</span>
                           </button>
                           <button
@@ -310,7 +311,7 @@ export function MyListingsPage() {
                             onClick={() => toggleListingStatus(book.id)}
                             className="inline-flex items-center gap-1.5 rounded-[8px] bg-white px-3 py-1.5 text-[12.5px] font-semibold text-[#7c5800] ring-1 ring-[#e6e2d9] hover:bg-[#fdf9f0]"
                           >
-                            <img src="/assets/figma/5bfc6.svg" alt="" className="size-3.5" />
+                            <img src={assetUrl("/assets/figma/5bfc6.svg")} alt="" className="size-3.5" />
                             <span>Deactivate</span>
                           </button>
                           <button
@@ -318,7 +319,7 @@ export function MyListingsPage() {
                             onClick={() => deleteListing(book.id)}
                             className="inline-flex items-center gap-1.5 rounded-[8px] bg-white px-3 py-1.5 text-[12.5px] font-semibold text-red-700 ring-1 ring-red-200 hover:bg-red-50"
                           >
-                            <img src="/assets/figma/62e1b.svg" alt="" className="size-3.5" />
+                            <img src={assetUrl("/assets/figma/62e1b.svg")} alt="" className="size-3.5" />
                             <span>Delete</span>
                           </button>
                         </>
@@ -334,7 +335,7 @@ export function MyListingsPage() {
         {/* Bottom CTA */}
         <div className="mt-8 flex flex-col items-start justify-between gap-4 rounded-[16px] bg-[#f1eee5] p-5 sm:flex-row sm:items-center">
           <div className="flex items-center gap-3">
-            <img src="/assets/figma/9ffaa.svg" alt="" className="size-8 shrink-0" />
+            <img src={assetUrl("/assets/figma/9ffaa.svg")} alt="" className="size-8 shrink-0" />
             <div>
               <p className="font-editorial text-[17px] font-bold text-[#013626]">
                 Have more textbooks or novels sitting idle on your shelf?
@@ -349,7 +350,7 @@ export function MyListingsPage() {
             to="/sell"
             className="inline-flex shrink-0 items-center gap-2 rounded-[8px] bg-[#1e4d3b] px-5 py-2.5 text-[13.5px] font-semibold text-white"
           >
-            <img src="/assets/figma/1f441.svg" alt="" className="size-3.5" />
+            <img src={assetUrl("/assets/figma/1f441.svg")} alt="" className="size-3.5" />
             <span>+ List Another Book</span>
           </Link>
         </div>

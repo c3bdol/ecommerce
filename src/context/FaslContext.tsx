@@ -1,3 +1,4 @@
+import { assetUrl } from '../lib/asset';
 import React, { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react';
 import {
   ADMIN_DISPUTES,
@@ -112,7 +113,7 @@ function createGuestProfile(): UserProfile {
     landmark: '',
     courierNote: '',
     pageCredits: 120,
-    avatar: '/assets/figma/0c421.png',
+    avatar: assetUrl('/assets/figma/0c421.png'),
     isSignedIn: false,
   };
 }
@@ -145,7 +146,7 @@ function buildFirebaseUserProfile(
     landmark: (remote?.landmark as string) || '',
     courierNote: (remote?.courier_note as string) || '',
     pageCredits: typeof remote?.page_credits === 'number' ? Math.max(0, remote.page_credits) : 120,
-    avatar: (remote?.avatar as string) || fbUser.photoURL || '/assets/figma/0c421.png',
+    avatar: (remote?.avatar as string) || fbUser.photoURL || assetUrl('/assets/figma/0c421.png'),
     isSignedIn: true,
   };
 }
@@ -180,7 +181,7 @@ function createInitialState(): PersistedState {
           landmark: "Facing Victoria Square, beside Beano's Café",
           courierNote: 'Call upon arrival at the outer gate; doorman will assist.',
           pageCredits: 120,
-          avatar: '/assets/figma/0c421.png',
+          avatar: assetUrl('/assets/figma/0c421.png'),
           isSignedIn: true,
         },
     books: mergedBooks,

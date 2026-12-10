@@ -1,3 +1,4 @@
+import { assetUrl } from '../lib/asset';
 import { Link, useParams } from 'react-router-dom';
 import { AccountSubNav } from '../components/AccountSubNav';
 import { StorefrontFooter } from '../components/StorefrontFooter';
@@ -46,14 +47,14 @@ export function OrderDetailsPage() {
               to="/orders"
               className="inline-flex items-center gap-1.5 rounded-[8px] bg-white px-3.5 py-2 text-[13px] font-semibold text-[#013626] ring-1 ring-[#e6e2d9] hover:bg-[#f7f3ea]"
             >
-              <img src="/assets/figma/34c20.svg" alt="" className="size-3.5" />
+              <img src={assetUrl("/assets/figma/34c20.svg")} alt="" className="size-3.5" />
               <span>Back to My Orders</span>
             </Link>
             <span className="font-mono text-[14px] font-bold text-[#013626]">
               Ref #{order.id.replace('#', '')}
             </span>
             <span className="inline-flex items-center gap-1.5 rounded-full bg-[#ffdea8] px-3 py-1 text-[12px] font-bold text-[#6f4e00]">
-              <img src="/assets/figma/0791e.svg" alt="" className="size-3.5" />
+              <img src={assetUrl("/assets/figma/0791e.svg")} alt="" className="size-3.5" />
               {order.paymentMethod} · {order.status}
             </span>
           </div>
@@ -70,7 +71,7 @@ export function OrderDetailsPage() {
               onClick={() => showToast(`Printing consignment slip for ${order.id}`)}
               className="inline-flex items-center gap-1.5 rounded-[8px] bg-white px-3.5 py-2 text-[13px] font-semibold text-[#013626] ring-1 ring-[#e6e2d9]"
             >
-              <img src="/assets/figma/57a0f.svg" alt="" className="size-3.5" />
+              <img src={assetUrl("/assets/figma/57a0f.svg")} alt="" className="size-3.5" />
               <span>Print Consignment Slip</span>
             </button>
           </div>
@@ -91,7 +92,7 @@ export function OrderDetailsPage() {
           </div>
 
           <div className="flex items-center gap-3 rounded-[12px] bg-[#f7f3ea] px-4 py-3 ring-1 ring-[#e6e2d9]">
-            <img src="/assets/figma/2ada5.svg" alt="" className="size-8 shrink-0" />
+            <img src={assetUrl("/assets/figma/2ada5.svg")} alt="" className="size-8 shrink-0" />
             <div>
               <div className="flex items-center gap-2">
                 <span className="text-[14px] font-bold text-[#013626]">~14 Mins to Doorstep</span>
@@ -112,7 +113,7 @@ export function OrderDetailsPage() {
             <section className="overflow-hidden rounded-[16px] bg-white shadow-xs ring-1 ring-[#e6e2d9]">
               <div className="flex items-center justify-between bg-[#f7f3ea] px-6 py-4">
                 <div className="flex items-center gap-2">
-                  <img src="/assets/figma/afb34.svg" alt="" className="size-5" />
+                  <img src={assetUrl("/assets/figma/afb34.svg")} alt="" className="size-5" />
                   <h2 className="font-editorial text-[19px] font-bold text-[#013626]">
                     Logistics &amp; Custody Timeline
                   </h2>
@@ -124,7 +125,7 @@ export function OrderDetailsPage() {
                 {/* Step 1 */}
                 <div className="flex gap-4">
                   <div className="flex size-8 shrink-0 items-center justify-center rounded-full bg-[#013626]">
-                    <img src="/assets/figma/59a43.svg" alt="" className="size-4" />
+                    <img src={assetUrl("/assets/figma/59a43.svg")} alt="" className="size-4" />
                   </div>
                   <div className="flex-1 rounded-[12px] bg-[#fdf9f0] p-4 ring-1 ring-[#e6e2d9]">
                     <div className="flex flex-wrap justify-between gap-2">
@@ -136,7 +137,7 @@ export function OrderDetailsPage() {
                       packaged volumes with parchment guard-sheets.
                     </p>
                     <p className="mt-2 inline-flex items-center gap-1.5 rounded bg-[#f1eee5] px-2.5 py-1 text-[11.5px] font-medium text-[#013626]">
-                      <img src="/assets/figma/28225.svg" alt="" className="size-3" />
+                      <img src={assetUrl("/assets/figma/28225.svg")} alt="" className="size-3" />
                       Physical check confirmed by Cairo Campus Scout
                     </p>
                   </div>
@@ -145,7 +146,7 @@ export function OrderDetailsPage() {
                 {/* Step 2 */}
                 <div className="flex gap-4">
                   <div className="flex size-8 shrink-0 items-center justify-center rounded-full bg-[#013626]">
-                    <img src="/assets/figma/59a43.svg" alt="" className="size-4" />
+                    <img src={assetUrl("/assets/figma/59a43.svg")} alt="" className="size-4" />
                   </div>
                   <div className="flex-1 rounded-[12px] bg-[#fdf9f0] p-4 ring-1 ring-[#e6e2d9]">
                     <div className="flex flex-wrap justify-between gap-2">
@@ -158,7 +159,7 @@ export function OrderDetailsPage() {
                     </p>
                     <div className="mt-2 flex flex-wrap items-center gap-3 text-[11.5px]">
                       <span className="inline-flex items-center gap-1 rounded-full bg-[#bbeed5] px-2.5 py-0.5 font-bold text-[#013626]">
-                        <img src="/assets/figma/4c54c.svg" alt="" className="size-3" />
+                        <img src={assetUrl("/assets/figma/4c54c.svg")} alt="" className="size-3" />
                         Bag Seal #SL-7729-04
                       </span>
                       <span className="text-[#717974]">Weight Verified: 1.28 kg</span>
@@ -207,7 +208,7 @@ export function OrderDetailsPage() {
                 {/* Step 4 */}
                 <div className="flex gap-4 opacity-80">
                   <div className="flex size-8 shrink-0 items-center justify-center rounded-full bg-[#e6e2d9]">
-                    <img src="/assets/figma/173cf.svg" alt="" className="size-4" />
+                    <img src={assetUrl("/assets/figma/173cf.svg")} alt="" className="size-4" />
                   </div>
                   <div className="flex-1 rounded-[12px] bg-[#f7f3ea] p-4">
                     <div className="flex flex-wrap justify-between gap-2">
@@ -248,10 +249,10 @@ export function OrderDetailsPage() {
                     className="flex flex-col gap-4 rounded-[12px] bg-[#fdf9f0] p-4 ring-1 ring-[#e6e2d9] sm:flex-row"
                   >
                     <img
-                      src={
+                      src={assetUrl(
                         item.coverImage ||
-                        (idx === 0 ? '/assets/figma/44b04.png' : '/assets/figma/1881f.png')
-                      }
+                          (idx === 0 ? '/assets/figma/44b04.png' : '/assets/figma/1881f.png')
+                      )}
                       alt={item.title}
                       className="h-32 w-24 shrink-0 rounded-[8px] object-cover shadow-xs"
                     />
@@ -272,14 +273,14 @@ export function OrderDetailsPage() {
 
                       <div className="mt-2 flex flex-wrap items-center gap-2 text-[11.5px]">
                         <span className="inline-flex items-center gap-1 rounded-full bg-[#bbeed5] px-2.5 py-0.5 font-bold text-[#013626]">
-                          <img src="/assets/figma/098e0.svg" alt="" className="size-3" />
+                          <img src={assetUrl("/assets/figma/098e0.svg")} alt="" className="size-3" />
                           {item.conditionGrade}
                         </span>
                         <span className="text-[#414944]">Seller: {item.sellerName}</span>
                       </div>
 
                       <div className="mt-3 flex items-start gap-2 rounded-[8px] bg-white p-2.5 text-[12px] text-[#414944]">
-                        <img src="/assets/figma/d96fa.svg" alt="" className="mt-0.5 size-3.5 shrink-0" />
+                        <img src={assetUrl("/assets/figma/d96fa.svg")} alt="" className="mt-0.5 size-3.5 shrink-0" />
                         <p>
                           <strong className="text-[#013626]">Verified Intake Inspector Note:</strong>{' '}
                           Solid binding, crisp clean pages, no undocumented highlighting or missing
@@ -296,7 +297,7 @@ export function OrderDetailsPage() {
             <section className="rounded-[16px] bg-white p-6 shadow-xs ring-1 ring-[#e6e2d9]">
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div className="flex items-center gap-2">
-                  <img src="/assets/figma/ffd63.svg" alt="" className="size-5" />
+                  <img src={assetUrl("/assets/figma/ffd63.svg")} alt="" className="size-5" />
                   <h2 className="font-editorial text-[19px] font-bold text-[#013626]">
                     Doorstep Inspection Covenant
                   </h2>
@@ -314,21 +315,21 @@ export function OrderDetailsPage() {
                     title: 'Cover & Spine Integrity',
                     desc: 'Examine corners and spine glue under ambient light for unlisted tears or split cloth boards.',
                     tag: 'Tactile Check',
-                    icon: '/assets/figma/ee5f2.svg',
+                    icon: assetUrl('/assets/figma/ee5f2.svg'),
                   },
                   {
                     num: '02',
                     title: 'Page Flip & Markings',
                     desc: 'Riffle through internal leaves to verify highlighter and pencil notations align with Grade ratings.',
                     tag: 'Margin Audit',
-                    icon: '/assets/figma/adf01.svg',
+                    icon: assetUrl('/assets/figma/adf01.svg'),
                   },
                   {
                     num: '03',
                     title: 'ISBN & Edition Match',
                     desc: 'Match the back cover barcode or copyright leaf print number against listed catalog entry.',
                     tag: 'Catalog Match',
-                    icon: '/assets/figma/deae5.svg',
+                    icon: assetUrl('/assets/figma/deae5.svg'),
                   },
                 ].map((c) => (
                   <div key={c.num} className="rounded-[12px] bg-[#f7f3ea] p-4">
@@ -336,7 +337,7 @@ export function OrderDetailsPage() {
                     <h3 className="mt-1 text-[14px] font-bold text-[#013626]">{c.title}</h3>
                     <p className="mt-1.5 text-[12px] leading-[18px] text-[#414944]">{c.desc}</p>
                     <p className="mt-3 inline-flex items-center gap-1.5 text-[11.5px] font-semibold text-[#013626]">
-                      <img src={c.icon} alt="" className="size-3.5" />
+                      <img src={assetUrl(c.icon)} alt="" className="size-3.5" />
                       {c.tag}
                     </p>
                   </div>
@@ -344,7 +345,7 @@ export function OrderDetailsPage() {
               </div>
 
               <div className="mt-4 flex items-center gap-3 rounded-[12px] bg-[rgba(187,238,213,0.4)] p-4 text-[13px] text-[#013626]">
-                <img src="/assets/figma/49c84.svg" alt="" className="size-5 shrink-0" />
+                <img src={assetUrl("/assets/figma/49c84.svg")} alt="" className="size-5 shrink-0" />
                 <div>
                   <p className="font-bold">Zero-Penalty Immediate Rejection</p>
                   <p className="text-[12.5px] text-[#414944]">
@@ -360,7 +361,7 @@ export function OrderDetailsPage() {
           <div className="flex flex-col gap-5 lg:col-span-4">
             <div className="rounded-[16px] bg-white p-5 shadow-xs ring-1 ring-[#e6e2d9]">
               <div className="flex items-center gap-2">
-                <img src="/assets/figma/d2df5.svg" alt="" className="size-4" />
+                <img src={assetUrl("/assets/figma/d2df5.svg")} alt="" className="size-4" />
                 <h3 className="font-editorial text-[17px] font-bold text-[#013626]">
                   Delivery Destination
                 </h3>
@@ -376,12 +377,12 @@ export function OrderDetailsPage() {
 
               <div className="mt-4">
                 <div className="flex items-center gap-1.5 text-[12px] font-bold text-[#013626]">
-                  <img src="/assets/figma/e41d8.svg" alt="" className="size-4" />
+                  <img src={assetUrl("/assets/figma/e41d8.svg")} alt="" className="size-4" />
                   <span>FASL Courier Fleet</span>
                 </div>
                 <div className="mt-2.5 flex items-center gap-3">
                   <img
-                    src="/assets/figma/e20dd.png"
+                    src={assetUrl("/assets/figma/e20dd.png")}
                     alt={order.courierName}
                     className="size-11 rounded-full object-cover ring-1 ring-[#e6e2d9]"
                   />
@@ -399,7 +400,7 @@ export function OrderDetailsPage() {
                     onClick={() => showToast(`Calling ${order.courierName}...`)}
                     className="flex h-[40px] items-center justify-center gap-2 rounded-[8px] bg-[#013626] text-[13px] font-semibold text-white"
                   >
-                    <img src="/assets/figma/67b83.svg" alt="" className="size-3.5" />
+                    <img src={assetUrl("/assets/figma/67b83.svg")} alt="" className="size-3.5" />
                     <span>Call Courier Directly</span>
                   </button>
                   <button
@@ -407,7 +408,7 @@ export function OrderDetailsPage() {
                     onClick={() => showToast(`Opening WhatsApp chat with ${order.courierName}`)}
                     className="flex h-[38px] items-center justify-center gap-2 rounded-[8px] bg-[#f7f3ea] text-[13px] font-semibold text-[#013626]"
                   >
-                    <img src="/assets/figma/233ff.svg" alt="" className="size-3.5" />
+                    <img src={assetUrl("/assets/figma/233ff.svg")} alt="" className="size-3.5" />
                     <span>WhatsApp Courier Chat</span>
                   </button>
                   <button
@@ -417,7 +418,7 @@ export function OrderDetailsPage() {
                     }
                     className="mt-1 inline-flex items-center justify-center gap-1.5 text-[12px] text-[#717974] hover:text-red-700"
                   >
-                    <img src="/assets/figma/67b0b.svg" alt="" className="size-3" />
+                    <img src={assetUrl("/assets/figma/67b0b.svg")} alt="" className="size-3" />
                     <span>Report Delivery / Address Issue</span>
                   </button>
                 </div>
@@ -428,7 +429,7 @@ export function OrderDetailsPage() {
             <div className="rounded-[16px] bg-white p-5 shadow-xs ring-1 ring-[#e6e2d9]">
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-2">
-                  <img src="/assets/figma/731c4.svg" alt="" className="size-4" />
+                  <img src={assetUrl("/assets/figma/731c4.svg")} alt="" className="size-4" />
                   <h3 className="font-editorial text-[17px] font-bold text-[#013626]">
                     COD Settlement
                   </h3>
@@ -467,7 +468,7 @@ export function OrderDetailsPage() {
               </div>
 
               <div className="mt-3 flex items-start gap-2.5 rounded-[10px] bg-[#f1eee5] p-3 text-[11.5px] text-[#414944]">
-                <img src="/assets/figma/beaee.svg" alt="" className="mt-0.5 size-4 shrink-0" />
+                <img src={assetUrl("/assets/figma/beaee.svg")} alt="" className="mt-0.5 size-4 shrink-0" />
                 <p>
                   <strong className="text-[#013626]">72-Hour Discrepancy Warranty:</strong> Funds
                   remain held in platform escrow until full buyer approval.
@@ -476,7 +477,7 @@ export function OrderDetailsPage() {
             </div>
 
             <div className="flex items-center gap-3 rounded-[14px] bg-[#eefaf3] p-4 ring-1 ring-[#bbeed5]">
-              <img src="/assets/figma/c7790.svg" alt="" className="size-7 shrink-0" />
+              <img src={assetUrl("/assets/figma/c7790.svg")} alt="" className="size-7 shrink-0" />
               <div>
                 <p className="text-[11.5px] font-bold uppercase text-[#013626]">
                   PAPER RECIRCULATION

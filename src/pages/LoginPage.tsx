@@ -1,3 +1,4 @@
+import { assetUrl } from '../lib/asset';
 import { type FormEvent, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useFasl } from '../context/FaslContext';
@@ -75,7 +76,7 @@ export function LoginPage() {
 
           {/* Egyptian University Info Callout */}
           <div className="mt-5 flex items-start gap-2.5 rounded-[12px] bg-[#eefaf3] p-3.5 text-[12.5px] text-[#013626]">
-            <img src="/assets/figma/4a6b1.svg" alt="" className="mt-0.5 size-4 shrink-0" />
+            <img src={assetUrl("/assets/figma/4a6b1.svg")} alt="" className="mt-0.5 size-4 shrink-0" />
             <p>
               <strong>Egyptian University (.edu.eg) Email?</strong> Log in with your institutional
               address to instantly verify your student badge and waive swap fees.
@@ -96,7 +97,7 @@ export function LoginPage() {
                   className="h-[44px] w-full rounded-[10px] border border-[#e6e2d9] bg-[#fdf9f0] px-3.5 pr-10 text-[14px] text-[#1c1c16] focus:outline-none focus:ring-2 focus:ring-[#1e4d3b]/30"
                 />
                 <img
-                  src="/assets/figma/2fd7d.svg"
+                  src={assetUrl("/assets/figma/2fd7d.svg")}
                   alt=""
                   className="absolute right-3.5 top-3.5 h-3 w-4"
                 />
@@ -121,7 +122,7 @@ export function LoginPage() {
                   className="absolute right-3 top-2.5"
                   aria-label="Toggle password"
                 >
-                  <img src="/assets/figma/ddfa5.svg" alt="" className="size-6" />
+                  <img src={assetUrl("/assets/figma/ddfa5.svg")} alt="" className="size-6" />
                 </button>
               </div>
             </div>
@@ -166,7 +167,7 @@ export function LoginPage() {
               className="mt-1 flex h-[46px] w-full items-center justify-center gap-2 rounded-[10px] bg-[#1e4d3b] text-[15px] font-semibold text-white transition hover:bg-[#013626] disabled:opacity-60"
             >
               <span>{submitting ? t.signingIn : t.signInBtn}</span>
-              <img src="/assets/figma/77060.svg" alt="" className="size-3.5" />
+              <img src={assetUrl("/assets/figma/77060.svg")} alt="" className="size-3.5" />
             </button>
           </form>
 
@@ -185,7 +186,7 @@ export function LoginPage() {
               }}
               className="flex h-[42px] items-center justify-center gap-2 rounded-[10px] bg-[#f7f3ea] text-[13px] font-semibold text-[#013626] ring-1 ring-[#e6e2d9] hover:bg-[#ece8df]"
             >
-              <img src="/assets/figma/aeadc.svg" alt="" className="size-4" />
+              <img src={assetUrl("/assets/figma/aeadc.svg")} alt="" className="size-4" />
               <span>Egyptian Uni SSO</span>
             </button>
             <button
@@ -204,7 +205,7 @@ export function LoginPage() {
               }}
               className="flex h-[42px] items-center justify-center gap-2 rounded-[10px] bg-[#f7f3ea] text-[13px] font-semibold text-[#013626] ring-1 ring-[#e6e2d9] hover:bg-[#ece8df]"
             >
-              <img src="/assets/figma/b5051.svg" alt="" className="size-4" />
+              <img src={assetUrl("/assets/figma/b5051.svg")} alt="" className="size-4" />
               <span>Google Account</span>
             </button>
           </div>
@@ -221,15 +222,15 @@ export function LoginPage() {
       {/* Trust Footer Badges */}
       <div className="mt-6 flex flex-wrap items-center justify-center gap-5 text-[12px] text-[#414944]">
         <span className="inline-flex items-center gap-1.5">
-          <img src="/assets/figma/42bbb.svg" alt="" className="size-3.5" />
+          <img src={assetUrl("/assets/figma/42bbb.svg")} alt="" className="size-3.5" />
           256-bit encrypted authentication
         </span>
         <span className="inline-flex items-center gap-1.5">
-          <img src="/assets/figma/daaca.svg" alt="" className="size-3.5" />
+          <img src={assetUrl("/assets/figma/daaca.svg")} alt="" className="size-3.5" />
           Community peer verified
         </span>
         <span className="inline-flex items-center gap-1.5">
-          <img src="/assets/figma/9ed76.svg" alt="" className="size-3.5" />
+          <img src={assetUrl("/assets/figma/9ed76.svg")} alt="" className="size-3.5" />
           Door-to-door book courier
         </span>
       </div>

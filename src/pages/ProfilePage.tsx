@@ -1,3 +1,4 @@
+import { assetUrl } from '../lib/asset';
 import { useState } from 'react';
 import { Link, Navigate } from 'react-router-dom';
 import { AccountSubNav } from '../components/AccountSubNav';
@@ -57,7 +58,7 @@ export function ProfilePage() {
         <div className="flex flex-wrap items-center justify-between gap-3 rounded-[14px] bg-[#eefaf3] px-5 py-3.5 ring-1 ring-[#bbeed5]">
           <div className="flex items-center gap-3">
             <div className="flex size-9 items-center justify-center rounded-full bg-white shadow-xs">
-              <img src="/assets/figma/be841.svg" alt="" className="size-4" />
+              <img src={assetUrl("/assets/figma/be841.svg")} alt="" className="size-4" />
             </div>
             <div>
               <p className="text-[14px] font-bold text-[#013626]">
@@ -69,7 +70,7 @@ export function ProfilePage() {
             </div>
           </div>
           <span className="inline-flex items-center gap-1.5 rounded-full bg-[#bbeed5] px-3 py-1 text-[12px] font-bold text-[#013626]">
-            <img src="/assets/figma/924d6.svg" alt="" className="size-3.5" />
+            <img src={assetUrl("/assets/figma/924d6.svg")} alt="" className="size-3.5" />
             Instant Courier Pass
           </span>
         </div>
@@ -82,13 +83,13 @@ export function ProfilePage() {
               <div className="flex items-center gap-4">
                 <div className="relative shrink-0">
                   <img
-                    src={user.avatar || '/assets/figma/0c421.png'}
+                    src={assetUrl(user.avatar || '/assets/figma/0c421.png')}
                     alt={user.name}
                     referrerPolicy="no-referrer"
                     className="size-[76px] rounded-full object-cover ring-2 ring-[#1e4d3b]"
                   />
                   <span className="absolute -bottom-1 -right-1 flex size-6 items-center justify-center rounded-full bg-[#7c5800] shadow-xs">
-                    <img src="/assets/figma/92769.svg" alt="" className="size-3.5" />
+                    <img src={assetUrl("/assets/figma/92769.svg")} alt="" className="size-3.5" />
                   </span>
                 </div>
 
@@ -100,7 +101,7 @@ export function ProfilePage() {
                     {user.arabicName || user.handle}
                   </p>
                   <span className="mt-1 inline-flex items-center gap-1 rounded-full bg-[#bbeed5] px-2.5 py-0.5 text-[11px] font-bold text-[#013626]">
-                    <img src="/assets/figma/11331.svg" alt="" className="size-3" />
+                    <img src={assetUrl("/assets/figma/11331.svg")} alt="" className="size-3" />
                     {user.university}
                   </span>
                 </div>
@@ -108,11 +109,11 @@ export function ProfilePage() {
 
               <div className="mt-4 flex items-center justify-between border-y border-[#e6e2d9] py-2.5 text-[12.5px]">
                 <span className="flex items-center gap-1 font-semibold text-[#013626]">
-                  <img src="/assets/figma/631ec.svg" alt="" className="size-3.5" />
+                  <img src={assetUrl("/assets/figma/631ec.svg")} alt="" className="size-3.5" />
                   ★ 4.9 <span className="font-normal text-[#717974]">(24 recirculations)</span>
                 </span>
                 <span className="flex items-center gap-1 text-[#414944]">
-                  <img src="/assets/figma/4f045.svg" alt="" className="size-3.5" />
+                  <img src={assetUrl("/assets/figma/4f045.svg")} alt="" className="size-3.5" />
                   100% response rate
                 </span>
               </div>
@@ -173,17 +174,17 @@ export function ProfilePage() {
                 <div className="mt-2 flex flex-col gap-2">
                   <div className="flex items-center justify-between rounded-[8px] bg-[#f7f3ea] px-3 py-2.5">
                     <div className="flex items-center gap-2.5">
-                      <img src="/assets/figma/13ea6.svg" alt="" className="size-4" />
+                      <img src={assetUrl("/assets/figma/13ea6.svg")} alt="" className="size-4" />
                       <div>
                         <p className="text-[13px] font-semibold text-[#013626]">{user.email}</p>
                         <p className="text-[11px] text-[#717974]">University domain confirmed</p>
                       </div>
                     </div>
-                    <img src="/assets/figma/62ee6.svg" alt="" className="h-4 w-3" />
+                    <img src={assetUrl("/assets/figma/62ee6.svg")} alt="" className="h-4 w-3" />
                   </div>
                   <div className="flex items-center justify-between rounded-[8px] bg-[#f7f3ea] px-3 py-2.5">
                     <div className="flex items-center gap-2.5">
-                      <img src="/assets/figma/691a6.svg" alt="" className="size-4" />
+                      <img src={assetUrl("/assets/figma/691a6.svg")} alt="" className="size-4" />
                       <div>
                         <p className="text-[13px] font-semibold text-[#013626]">
                           {user.phone || 'Not provided yet'}
@@ -191,7 +192,7 @@ export function ProfilePage() {
                         <p className="text-[11px] text-[#717974]">WhatsApp courier contact</p>
                       </div>
                     </div>
-                    <img src="/assets/figma/62ee6.svg" alt="" className="h-4 w-3" />
+                    <img src={assetUrl("/assets/figma/62ee6.svg")} alt="" className="h-4 w-3" />
                   </div>
                 </div>
               </div>
@@ -204,7 +205,7 @@ export function ProfilePage() {
                 }}
                 className="mt-4 flex h-[40px] w-full items-center justify-center gap-2 rounded-[10px] bg-[#ece8df] text-[13.5px] font-semibold text-[#013626] hover:bg-[#e1dcd0]"
               >
-                <img src="/assets/figma/99017.svg" alt="" className="size-3.5" />
+                <img src={assetUrl("/assets/figma/99017.svg")} alt="" className="size-3.5" />
                 <span>{t.editProfileDetails}</span>
               </button>
             </div>
@@ -219,15 +220,15 @@ export function ProfilePage() {
               </div>
               <div className="mt-3 flex flex-wrap gap-2">
                 <span className="inline-flex items-center gap-1.5 rounded-full bg-[#f1eee5] px-3 py-1.5 text-[12px] font-semibold text-[#013626]">
-                  <img src="/assets/figma/3d6bb.svg" alt="" className="size-3.5" />
+                  <img src={assetUrl("/assets/figma/3d6bb.svg")} alt="" className="size-3.5" />
                   Heritage Preserver
                 </span>
                 <span className="inline-flex items-center gap-1.5 rounded-full bg-[#f1eee5] px-3 py-1.5 text-[12px] font-semibold text-[#013626]">
-                  <img src="/assets/figma/3d2d1.svg" alt="" className="size-3.5" />
+                  <img src={assetUrl("/assets/figma/3d2d1.svg")} alt="" className="size-3.5" />
                   10+ Cairo Swaps
                 </span>
                 <span className="inline-flex items-center gap-1.5 rounded-full bg-[#f1eee5] px-3 py-1.5 text-[12px] font-semibold text-[#013626]">
-                  <img src="/assets/figma/47fe9.svg" alt="" className="size-3.5" />
+                  <img src={assetUrl("/assets/figma/47fe9.svg")} alt="" className="size-3.5" />
                   Impeccable Packaging
                 </span>
               </div>
@@ -246,7 +247,7 @@ export function ProfilePage() {
                   FASL PAGE CREDIT LEDGER
                 </p>
                 <div className="mt-2 flex items-center gap-3">
-                  <img src="/assets/figma/e7dbb.svg" alt="" className="size-10" />
+                  <img src={assetUrl("/assets/figma/e7dbb.svg")} alt="" className="size-10" />
                   <div>
                     <p className="text-[28px] font-bold leading-none">
                       {user.pageCredits}{' '}
@@ -265,7 +266,7 @@ export function ProfilePage() {
                   to="/cart"
                   className="inline-flex items-center gap-1.5 rounded-[10px] bg-[#fdbf40] px-4 py-2.5 text-[13px] font-bold text-[#5e4200] hover:brightness-105"
                 >
-                  <img src="/assets/figma/dfa10.svg" alt="" className="size-4" />
+                  <img src={assetUrl("/assets/figma/dfa10.svg")} alt="" className="size-4" />
                   <span>Redeem Credits</span>
                 </Link>
                 <Link
@@ -281,7 +282,7 @@ export function ProfilePage() {
             <section className="rounded-[16px] bg-white p-5 shadow-xs ring-1 ring-[#e6e2d9]">
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-2">
-                  <img src="/assets/figma/a7a3c.svg" alt="" className="size-4" />
+                  <img src={assetUrl("/assets/figma/a7a3c.svg")} alt="" className="size-4" />
                   <h2 className="font-editorial text-[17px] font-bold text-[#013626]">
                     Default Delivery Hub
                   </h2>
@@ -325,7 +326,7 @@ export function ProfilePage() {
                       </>
                     )}
                     <p className="mt-2 flex items-center gap-1.5 text-[12px] text-[#7c5800]">
-                      <img src="/assets/figma/85ab1.svg" alt="" className="size-3.5" />
+                      <img src={assetUrl("/assets/figma/85ab1.svg")} alt="" className="size-3.5" />
                       <span>Courier Instruction: &ldquo;{user.courierNote}&rdquo;</span>
                     </p>
                   </div>
@@ -343,7 +344,7 @@ export function ProfilePage() {
                       onClick={() => showToast('Secondary campus hub address drawer ready')}
                       className="inline-flex items-center gap-1 rounded-[8px] bg-[#013626] px-3 py-1.5 text-[12.5px] font-semibold text-white"
                     >
-                      <img src="/assets/figma/12237.svg" alt="" className="size-3" />
+                      <img src={assetUrl("/assets/figma/12237.svg")} alt="" className="size-3" />
                       <span>New Address</span>
                     </button>
                   </div>
@@ -368,7 +369,7 @@ export function ProfilePage() {
                       <span className="rounded-full bg-[#bbeed5] px-2.5 py-0.5 text-[11px] font-bold text-[#013626]">
                         {latestOrder ? latestOrder.status : 'No Active Orders'}
                       </span>
-                      <img src="/assets/figma/5fe59.svg" alt="" className="h-3.5 w-4.5" />
+                      <img src={assetUrl("/assets/figma/5fe59.svg")} alt="" className="h-3.5 w-4.5" />
                     </div>
                     <h3 className="mt-3 text-[16px] font-bold text-[#013626]">
                       {latestOrder ? `Order ${latestOrder.id}` : 'No Recent Orders'}
@@ -381,7 +382,7 @@ export function ProfilePage() {
                         : 'Browse the catalog to place your first order.'}
                     </p>
                     <p className="mt-2 flex items-center gap-1 text-[11.5px] text-[#7c5800]">
-                      <img src="/assets/figma/bf130.svg" alt="" className="size-3" />
+                      <img src={assetUrl("/assets/figma/bf130.svg")} alt="" className="size-3" />
                       <span>{latestOrder ? latestOrder.etaText : '15-min doorstep inspection'}</span>
                     </p>
                   </div>
@@ -390,7 +391,7 @@ export function ProfilePage() {
                     className="mt-4 inline-flex items-center justify-center gap-1.5 rounded-[8px] bg-[#013626] py-2 text-[12.5px] font-semibold text-white"
                   >
                     <span>{latestOrder ? 'Track Delivery' : 'View Orders'}</span>
-                    <img src="/assets/figma/28520.svg" alt="" className="size-2.5" />
+                    <img src={assetUrl("/assets/figma/28520.svg")} alt="" className="size-2.5" />
                   </Link>
                 </div>
 
@@ -401,7 +402,7 @@ export function ProfilePage() {
                       <span className="rounded-full bg-[#ece8df] px-2.5 py-0.5 text-[11px] font-bold text-[#013626]">
                         {ownedBooks.length} {ownedBooks.length === 1 ? 'Book' : 'Books'}
                       </span>
-                      <img src="/assets/figma/c5bbc.svg" alt="" className="size-4" />
+                      <img src={assetUrl("/assets/figma/c5bbc.svg")} alt="" className="size-4" />
                     </div>
                     <h3 className="mt-3 text-[16px] font-bold text-[#013626]">My Active Listings</h3>
                     <p className="mt-1 text-[12.5px] text-[#414944]">
@@ -410,7 +411,7 @@ export function ProfilePage() {
                       {ownedBooks.filter((b) => b.listingStatus === 'Sold').length} Sold
                     </p>
                     <p className="mt-2 flex items-center gap-1 text-[11.5px] text-[#414944]">
-                      <img src="/assets/figma/f5f81.svg" alt="" className="size-3" />
+                      <img src={assetUrl("/assets/figma/f5f81.svg")} alt="" className="size-3" />
                       <span>
                         {ownedBooks.reduce((s, b) => s + (b.views || 0), 0)} total shelf views
                       </span>
@@ -421,7 +422,7 @@ export function ProfilePage() {
                     className="mt-4 inline-flex items-center justify-center gap-1.5 rounded-[8px] bg-[#f7f3ea] py-2 text-[12.5px] font-semibold text-[#013626] ring-1 ring-[#e6e2d9]"
                   >
                     <span>Manage Listings</span>
-                    <img src="/assets/figma/0b942.svg" alt="" className="size-2.5" />
+                    <img src={assetUrl("/assets/figma/0b942.svg")} alt="" className="size-2.5" />
                   </Link>
                 </div>
 
@@ -432,14 +433,14 @@ export function ProfilePage() {
                       <span className="rounded-full bg-[#ffdea8] px-2.5 py-0.5 text-[11px] font-bold text-[#6f4e00]">
                         {pendingOffers.length} Awaiting Review
                       </span>
-                      <img src="/assets/figma/01f93.svg" alt="" className="size-4" />
+                      <img src={assetUrl("/assets/figma/01f93.svg")} alt="" className="size-4" />
                     </div>
                     <h3 className="mt-3 text-[16px] font-bold text-[#013626]">Exchange Offers</h3>
                     <p className="mt-1 text-[12.5px] text-[#414944]">
                       Sarah M. proposed trade for Pragmatic Programmer
                     </p>
                     <p className="mt-2 flex items-center gap-1 text-[11.5px] text-red-700">
-                      <img src="/assets/figma/4ce21.svg" alt="" className="size-3" />
+                      <img src={assetUrl("/assets/figma/4ce21.svg")} alt="" className="size-3" />
                       <span>Offer expires in 18 hrs</span>
                     </p>
                   </div>
@@ -448,7 +449,7 @@ export function ProfilePage() {
                     className="mt-4 inline-flex items-center justify-center gap-1.5 rounded-[8px] bg-[#fdbf40] py-2 text-[12.5px] font-bold text-[#5e4200]"
                   >
                     <span>Review Offers</span>
-                    <img src="/assets/figma/89b2a.svg" alt="" className="size-2.5" />
+                    <img src={assetUrl("/assets/figma/89b2a.svg")} alt="" className="size-2.5" />
                   </Link>
                 </div>
               </div>

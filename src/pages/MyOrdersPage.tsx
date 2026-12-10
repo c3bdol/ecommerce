@@ -1,3 +1,4 @@
+import { assetUrl } from '../lib/asset';
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { AccountSubNav } from '../components/AccountSubNav';
@@ -53,7 +54,7 @@ export function MyOrdersPage() {
               {cumulativeSpend}.00 <span className="text-[13px]">EGP</span>
             </p>
             <p className="mt-0.5 inline-flex items-center gap-1 text-[11.5px] text-[#414944]">
-              <img src="/assets/figma/102a5.svg" alt="" className="size-3" />
+              <img src={assetUrl("/assets/figma/102a5.svg")} alt="" className="size-3" />
               <span>{userOrders.length} Orders Placed</span>
             </p>
           </div>
@@ -111,7 +112,7 @@ export function MyOrdersPage() {
                       {order.id}
                     </span>
                     <span className="inline-flex items-center gap-1 text-[#717974]">
-                      <img src="/assets/figma/841c8.svg" alt="" className="size-3.5" />
+                      <img src={assetUrl("/assets/figma/841c8.svg")} alt="" className="size-3.5" />
                       Placed {order.placedAt}
                     </span>
                   </div>
@@ -124,7 +125,7 @@ export function MyOrdersPage() {
                     }`}
                   >
                     <img
-                      src={inTransit ? '/assets/figma/6f856.svg' : '/assets/figma/19974.svg'}
+                      src={inTransit ? assetUrl('/assets/figma/6f856.svg') : assetUrl('/assets/figma/19974.svg')}
                       alt=""
                       className="size-3.5"
                     />
@@ -136,7 +137,7 @@ export function MyOrdersPage() {
                   <>
                     <div className="mt-4 flex flex-wrap items-center justify-between gap-3 rounded-[12px] bg-[#f7f3ea] p-4">
                       <div className="flex items-center gap-3">
-                        <img src="/assets/figma/3a9cd.svg" alt="" className="size-8 shrink-0" />
+                        <img src={assetUrl("/assets/figma/3a9cd.svg")} alt="" className="size-8 shrink-0" />
                         <div>
                           <p className="text-[13px] font-bold text-[#013626]">
                             Estimated Doorstep Inspection Checkpoint
@@ -251,7 +252,7 @@ export function MyOrdersPage() {
                             onClick={() => showToast(`Downloaded invoice PDF for ${order.id}`)}
                             className="inline-flex h-[38px] items-center justify-center gap-1.5 rounded-[8px] bg-white text-[13px] font-semibold text-[#013626] ring-1 ring-[#e6e2d9]"
                           >
-                            <img src="/assets/figma/2026f.svg" alt="" className="size-3.5" />
+                            <img src={assetUrl("/assets/figma/2026f.svg")} alt="" className="size-3.5" />
                             <span>View Receipt / Invoice</span>
                           </button>
                         </div>
@@ -309,7 +310,7 @@ export function MyOrdersPage() {
         <section className="mt-8 flex flex-col items-start justify-between gap-4 rounded-[16px] bg-white p-6 shadow-xs ring-1 ring-[#e6e2d9] sm:flex-row sm:items-center">
           <div className="flex items-center gap-4">
             <div className="flex size-12 shrink-0 items-center justify-center rounded-[12px] bg-[#013626]">
-              <img src="/assets/figma/563e6.svg" alt="" className="size-6" />
+              <img src={assetUrl("/assets/figma/563e6.svg")} alt="" className="size-6" />
             </div>
             <div>
               <h3 className="font-editorial text-[18px] font-bold text-[#013626]">

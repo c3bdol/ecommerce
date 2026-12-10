@@ -1,3 +1,4 @@
+import { assetUrl } from '../lib/asset';
 import React from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { FasalBrandMark } from './StorefrontHeader';
@@ -147,7 +148,7 @@ export function AdminShell({ children, searchValue = '', onSearchChange }: Admin
             </Link>
             <div className="flex items-center gap-2">
               <img
-                src="/assets/figma/0c421.png"
+                src={assetUrl("/assets/figma/0c421.png")}
                 alt="Admin"
                 className="size-8 rounded-full object-cover ring-1 ring-[#e6e2d9]"
               />

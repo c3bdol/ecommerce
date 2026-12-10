@@ -1,3 +1,4 @@
+import { assetUrl } from '../lib/asset';
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { AccountSubNav } from '../components/AccountSubNav';
@@ -26,7 +27,7 @@ export function ExchangeOffersPage() {
         <section className="flex flex-col justify-between gap-4 rounded-[16px] bg-white p-6 shadow-xs ring-1 ring-[#e6e2d9] sm:flex-row sm:items-center">
           <div>
             <span className="inline-flex items-center gap-1.5 rounded-full bg-[#bbeed5] px-3 py-1 text-[11.5px] font-bold text-[#013626]">
-              <img src="/assets/figma/9b7cf.svg" alt="" className="size-3.5" />
+              <img src={assetUrl("/assets/figma/9b7cf.svg")} alt="" className="size-3.5" />
               Direct Peer Barter System · بروتوكول التبادل المباشر
             </span>
             <h1 className="font-editorial mt-2 text-[30px] font-bold text-[#013626]">
@@ -49,7 +50,7 @@ export function ExchangeOffersPage() {
               to="/browse"
               className="inline-flex items-center gap-2 rounded-[10px] bg-[#f7f3ea] px-4 py-2.5 text-[13.5px] font-semibold text-[#013626] ring-1 ring-[#e6e2d9]"
             >
-              <img src="/assets/figma/fb749.svg" alt="" className="size-4" />
+              <img src={assetUrl("/assets/figma/fb749.svg")} alt="" className="size-4" />
               <span>Browse Exchange Pool</span>
             </Link>
           </div>
@@ -66,7 +67,7 @@ export function ExchangeOffersPage() {
               </p>
             </div>
             <div className="flex size-12 items-center justify-center rounded-[12px] bg-[#bbeed5]">
-              <img src="/assets/figma/729e1.svg" alt="" className="size-6" />
+              <img src={assetUrl("/assets/figma/729e1.svg")} alt="" className="size-6" />
             </div>
           </div>
 
@@ -78,7 +79,7 @@ export function ExchangeOffersPage() {
               </p>
             </div>
             <div className="flex size-12 items-center justify-center rounded-[12px] bg-[#a6f4bd]">
-              <img src="/assets/figma/79a03.svg" alt="" className="size-6" />
+              <img src={assetUrl("/assets/figma/79a03.svg")} alt="" className="size-6" />
             </div>
           </div>
 
@@ -90,7 +91,7 @@ export function ExchangeOffersPage() {
               </p>
             </div>
             <div className="flex size-12 items-center justify-center rounded-[12px] bg-[#ffdea8]">
-              <img src="/assets/figma/9b843.svg" alt="" className="size-6" />
+              <img src={assetUrl("/assets/figma/9b843.svg")} alt="" className="size-6" />
             </div>
           </div>
         </div>
@@ -149,7 +150,7 @@ export function ExchangeOffersPage() {
                   </span>
                 </div>
                 <span className="inline-flex items-center gap-1.5 rounded-full bg-[#ffdea8] px-3 py-1 text-[12px] font-bold text-[#6f4e00]">
-                  <img src="/assets/figma/cc6ff.svg" alt="" className="size-3.5" />
+                  <img src={assetUrl("/assets/figma/cc6ff.svg")} alt="" className="size-3.5" />
                   {offer.expiresIn}
                 </span>
               </div>
@@ -168,7 +169,7 @@ export function ExchangeOffersPage() {
                       <span className="font-bold text-[#013626]">{offer.peerName}</span>
                       <span className="text-[12px] text-[#717974]">{offer.peerHandle}</span>
                       <span className="inline-flex items-center gap-1 rounded-full bg-[#a6f4bd] px-2 py-0.5 text-[11px] font-bold text-[#013626]">
-                        <img src="/assets/figma/feefc.svg" alt="" className="size-3" />
+                        <img src={assetUrl("/assets/figma/feefc.svg")} alt="" className="size-3" />
                         Verified Student
                       </span>
                     </div>
@@ -179,7 +180,7 @@ export function ExchangeOffersPage() {
                 </div>
 
                 <div className="flex items-center gap-2 rounded-[10px] bg-white px-3.5 py-2 text-[12px] text-[#414944] shadow-xs">
-                  <img src="/assets/figma/5fe59.svg" alt="" className="size-4 shrink-0" />
+                  <img src={assetUrl("/assets/figma/5fe59.svg")} alt="" className="size-4 shrink-0" />
                   <span>
                     <strong>Preference:</strong> {offer.preference}
                   </span>
@@ -262,7 +263,7 @@ export function ExchangeOffersPage() {
                             {offer.peerBook.proofPhotos.map((src) => (
                               <img
                                 key={src}
-                                src={src}
+                                src={assetUrl(src)}
                                 alt="Proof"
                                 className="size-7 rounded object-cover ring-1 ring-[#013626]"
                               />

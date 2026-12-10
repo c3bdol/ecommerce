@@ -1,3 +1,4 @@
+import { assetUrl } from '../lib/asset';
 import { type FormEvent, useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import { StorefrontFooter } from '../components/StorefrontFooter';
@@ -38,10 +39,10 @@ const CONDITION_TIERS: {
 ];
 
 const PHOTOS = [
-  { label: '01 Front Cover', src: '/assets/figma/a0ee6.png' },
-  { label: '02 Spine Integrity', src: '/assets/figma/bbfae.png' },
-  { label: '03 Page Edges', src: '/assets/figma/4e142.png' },
-  { label: '04 Barcode / ISBN', src: '/assets/figma/8f9fe.png' },
+  { label: '01 Front Cover', src: assetUrl('/assets/figma/a0ee6.png') },
+  { label: '02 Spine Integrity', src: assetUrl('/assets/figma/bbfae.png') },
+  { label: '03 Page Edges', src: assetUrl('/assets/figma/4e142.png') },
+  { label: '04 Barcode / ISBN', src: assetUrl('/assets/figma/8f9fe.png') },
 ];
 
 export function CreateListingPage() {
@@ -146,7 +147,7 @@ export function CreateListingPage() {
         {/* Breadcrumb */}
         <div className="flex items-center gap-2 text-[12.5px] text-[#717974]">
           <Link to="/" className="inline-flex items-center gap-1 hover:text-[#013626]">
-            <img src="/assets/figma/77362.svg" alt="" className="size-3" />
+            <img src={assetUrl("/assets/figma/77362.svg")} alt="" className="size-3" />
             <span>Home</span>
           </Link>
           <span>/</span>
@@ -177,15 +178,15 @@ export function CreateListingPage() {
 
           <div className="flex flex-wrap gap-3 rounded-[12px] bg-white px-4 py-3 text-[12px] font-semibold text-[#013626] shadow-xs ring-1 ring-[#e6e2d9]">
             <span className="inline-flex items-center gap-1.5">
-              <img src="/assets/figma/72116.svg" alt="" className="size-3.5" />
+              <img src={assetUrl("/assets/figma/72116.svg")} alt="" className="size-3.5" />
               Doorstep Courier
             </span>
             <span className="inline-flex items-center gap-1.5">
-              <img src="/assets/figma/e4fe2.svg" alt="" className="size-3.5" />
+              <img src={assetUrl("/assets/figma/e4fe2.svg")} alt="" className="size-3.5" />
               0% Upfront Listing
             </span>
             <span className="inline-flex items-center gap-1.5">
-              <img src="/assets/figma/0791e.svg" alt="" className="size-3.5" />
+              <img src={assetUrl("/assets/figma/0791e.svg")} alt="" className="size-3.5" />
               15-Min Doorstep Guarantee
             </span>
           </div>
@@ -211,7 +212,7 @@ export function CreateListingPage() {
               <div className="mt-4 flex flex-col gap-2 sm:flex-row">
                 <div className="relative flex-1">
                   <img
-                    src="/assets/figma/50626.svg"
+                    src={assetUrl("/assets/figma/50626.svg")}
                     alt=""
                     className="pointer-events-none absolute left-3 top-3.5 size-4"
                   />
@@ -228,7 +229,7 @@ export function CreateListingPage() {
                   onClick={handleAutofill}
                   className="inline-flex h-[44px] items-center justify-center gap-2 rounded-[8px] bg-[#013626] px-4 text-[13.5px] font-semibold text-white hover:bg-[#1e4d3b]"
                 >
-                  <img src="/assets/figma/bc227.svg" alt="" className="size-4" />
+                  <img src={assetUrl("/assets/figma/bc227.svg")} alt="" className="size-4" />
                   <span>Quick Autofill via ISBN</span>
                 </button>
               </div>
@@ -440,7 +441,7 @@ export function CreateListingPage() {
                 </div>
 
                 <div className="flex items-start gap-2.5 rounded-[10px] bg-[#f7f3ea] p-3.5 sm:col-span-7">
-                  <img src="/assets/figma/ff731.svg" alt="" className="mt-0.5 size-4 shrink-0" />
+                  <img src={assetUrl("/assets/figma/ff731.svg")} alt="" className="mt-0.5 size-4 shrink-0" />
                   <div>
                     <p className="text-[12.5px] font-bold text-[#013626]">Cairo Retail Benchmark</p>
                     <p className="mt-0.5 text-[11.5px] text-[#414944]">
@@ -507,7 +508,7 @@ export function CreateListingPage() {
             <section className="rounded-[16px] bg-white p-6 shadow-xs ring-1 ring-[#e6e2d9]">
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-2">
-                  <img src="/assets/figma/46c3e.svg" alt="" className="size-4" />
+                  <img src={assetUrl("/assets/figma/46c3e.svg")} alt="" className="size-4" />
                   <h2 className="font-editorial text-[17px] font-bold text-[#013626]">
                     Verification Photos (4 Angles)
                   </h2>
@@ -524,7 +525,7 @@ export function CreateListingPage() {
                 onClick={() => showToast('All 4 physical inspection angles verified')}
                 className="mt-4 flex w-full flex-col items-center justify-center rounded-[12px] border-2 border-dashed border-[#d5d0c4] bg-[#fdf9f0] py-5 text-center hover:border-[#1e4d3b]"
               >
-                <img src="/assets/figma/1b61f.svg" alt="" className="size-8" />
+                <img src={assetUrl("/assets/figma/1b61f.svg")} alt="" className="size-8" />
                 <p className="mt-2 text-[13px] font-bold text-[#013626]">
                   Drag &amp; drop additional angle shots
                 </p>
@@ -539,9 +540,9 @@ export function CreateListingPage() {
                     key={p.label}
                     className="relative overflow-hidden rounded-[10px] bg-[#ece8df] ring-1 ring-[#e6e2d9]"
                   >
-                    <img src={p.src} alt={p.label} className="aspect-[4/3] w-full object-cover" />
+                    <img src={assetUrl(p.src)} alt={p.label} className="aspect-[4/3] w-full object-cover" />
                     <span className="absolute right-2 top-2 flex size-5 items-center justify-center rounded-full bg-[#013626]">
-                      <img src="/assets/figma/c7a53.svg" alt="" className="size-3" />
+                      <img src={assetUrl("/assets/figma/c7a53.svg")} alt="" className="size-3" />
                     </span>
                     <div className="flex items-center justify-between bg-white px-2.5 py-1.5 text-[11px]">
                       <span className="font-semibold text-[#013626]">{p.label}</span>
@@ -555,7 +556,7 @@ export function CreateListingPage() {
             {/* The FASL Peer Covenant */}
             <section className="rounded-[16px] bg-[#013626] p-5 text-white shadow-xs">
               <div className="flex items-center gap-2">
-                <img src="/assets/figma/9902c.svg" alt="" className="size-5" />
+                <img src={assetUrl("/assets/figma/9902c.svg")} alt="" className="size-5" />
                 <div>
                   <h3 className="font-editorial text-[16px] font-bold">The FASL Peer Covenant</h3>
                   <p className="text-[11px] text-[#8cbda6]">ميثاق التداول الآمن في القاهرة الكبرى</p>
@@ -563,14 +564,14 @@ export function CreateListingPage() {
               </div>
               <div className="mt-3 flex flex-col gap-2.5 text-[12.5px] text-[#d5e5dc]">
                 <div className="flex items-start gap-2">
-                  <img src="/assets/figma/9b6b6.svg" alt="" className="mt-0.5 size-3.5 shrink-0" />
+                  <img src={assetUrl("/assets/figma/9b6b6.svg")} alt="" className="mt-0.5 size-3.5 shrink-0" />
                   <p>
                     <strong className="text-white">15-Minute Doorstep Inspection:</strong> Buyer
                     verifies spine, text, and pages in front of our courier before payment settles.
                   </p>
                 </div>
                 <div className="flex items-start gap-2">
-                  <img src="/assets/figma/95558.svg" alt="" className="mt-0.5 size-3.5 shrink-0" />
+                  <img src={assetUrl("/assets/figma/95558.svg")} alt="" className="mt-0.5 size-3.5 shrink-0" />
                   <p>
                     <strong className="text-white">Instant Seller Escrow:</strong> Payout
                     transferred to your Egyptian bank or InstaPay within 60 minutes of delivery.
@@ -624,7 +625,7 @@ export function CreateListingPage() {
                 type="submit"
                 className="mt-3 flex h-[46px] w-full items-center justify-center gap-2 rounded-[10px] bg-[#013626] text-[15px] font-semibold text-white transition hover:bg-[#1e4d3b]"
               >
-                <img src="/assets/figma/4b609.svg" alt="" className="size-4" />
+                <img src={assetUrl("/assets/figma/4b609.svg")} alt="" className="size-4" />
                 <span>Publish Book Listing · نشر الكتاب</span>
               </button>
 
@@ -634,7 +635,7 @@ export function CreateListingPage() {
                   onClick={() => showToast('Draft saved locally')}
                   className="inline-flex h-[40px] items-center justify-center gap-1.5 rounded-[8px] bg-[#f7f3ea] text-[13px] font-semibold text-[#013626]"
                 >
-                  <img src="/assets/figma/471a8.svg" alt="" className="size-3.5" />
+                  <img src={assetUrl("/assets/figma/471a8.svg")} alt="" className="size-3.5" />
                   <span>Save Draft</span>
                 </button>
                 <Link

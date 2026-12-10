@@ -1,3 +1,4 @@
+import { assetUrl } from '../lib/asset';
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { BookCoverArt } from '../components/BookCoverArt';
@@ -8,12 +9,12 @@ import { INITIAL_CATEGORIES } from '../data/mockData';
 import { getT, localizeCondition, currencyLabel } from '../i18n/translations';
 
 const CATEGORY_ICONS = [
-  '/assets/figma/a3913.svg',
-  '/assets/figma/8ab02.svg',
-  '/assets/figma/e213a.svg',
-  '/assets/figma/57cc6.svg',
-  '/assets/figma/90aa2.svg',
-  '/assets/figma/3b006.svg',
+  assetUrl('/assets/figma/a3913.svg'),
+  assetUrl('/assets/figma/8ab02.svg'),
+  assetUrl('/assets/figma/e213a.svg'),
+  assetUrl('/assets/figma/57cc6.svg'),
+  assetUrl('/assets/figma/90aa2.svg'),
+  assetUrl('/assets/figma/3b006.svg'),
 ];
 
 export function HomePage() {
@@ -71,14 +72,14 @@ export function HomePage() {
                   to="/browse"
                   className="inline-flex h-[44px] items-center gap-2.5 rounded-[10px] bg-[#1e4d3b] px-6 text-[15px] font-semibold text-white shadow-xs transition hover:bg-[#013626]"
                 >
-                  <img src="/assets/figma/6117c.svg" alt="" className="h-[13.33px] w-[18.33px]" />
+                  <img src={assetUrl("/assets/figma/6117c.svg")} alt="" className="h-[13.33px] w-[18.33px]" />
                   <span>{t.ctaBrowse}</span>
                 </Link>
                 <Link
                   to="/sell"
                   className="inline-flex h-[44px] items-center gap-2.5 rounded-[10px] bg-white px-6 text-[15px] font-semibold text-[#1e4d3b] shadow-xs ring-1 ring-[#e6e2d9] transition hover:bg-[#f7f3ea]"
                 >
-                  <img src="/assets/figma/d129e.svg" alt="" className="size-[16.67px]" />
+                  <img src={assetUrl("/assets/figma/d129e.svg")} alt="" className="size-[16.67px]" />
                   <span>{t.ctaSell}</span>
                 </Link>
               </div>
@@ -156,7 +157,7 @@ export function HomePage() {
 
                   <div className="flex items-center justify-between px-2 pt-1 text-[12px] font-medium text-[#717974]">
                     <div className="flex items-center gap-1.5">
-                      <img src="/assets/figma/fcf3d.svg" alt="" className="size-[13.33px]" />
+                      <img src={assetUrl("/assets/figma/fcf3d.svg")} alt="" className="size-[13.33px]" />
                       <span>Verified Spine &amp; Free of Markings</span>
                     </div>
                     <span>Dokki · Zewail Hub</span>
@@ -165,7 +166,7 @@ export function HomePage() {
 
                 {/* Floating Guarantee Tag */}
                 <div className="absolute -right-3 -top-4 flex items-center gap-2 rounded-[12px] bg-[#fdbf40] px-3.5 py-2 shadow-md">
-                  <img src="/assets/figma/bcb22.svg" alt="" className="h-[15px] w-[12px]" />
+                  <img src={assetUrl("/assets/figma/bcb22.svg")} alt="" className="h-[15px] w-[12px]" />
                   <span className="text-[12px] font-bold text-[#6f4e00]">
                     100% Doorstep Inspection Guarantee
                   </span>
@@ -191,7 +192,7 @@ export function HomePage() {
               className="inline-flex items-center gap-1.5 text-[14px] font-semibold text-[#1e4d3b] hover:underline"
             >
               <span>{t.viewAll}</span>
-              <img src="/assets/figma/041ad.svg" alt="" className="size-[10.67px]" />
+              <img src={assetUrl("/assets/figma/041ad.svg")} alt="" className="size-[10.67px]" />
             </Link>
           </div>
 
@@ -202,7 +203,7 @@ export function HomePage() {
                 title: t.step1Title,
                 desc: t.step1Desc,
                 pill: t.step1Pill,
-                icon: '/assets/figma/a830b.svg',
+                icon: assetUrl('/assets/figma/a830b.svg'),
                 iconBg: 'bg-[#f1eee5]',
               },
               {
@@ -210,7 +211,7 @@ export function HomePage() {
                 title: t.step2Title,
                 desc: t.step2Desc,
                 pill: t.step2Pill,
-                icon: '/assets/figma/afc37.svg',
+                icon: assetUrl('/assets/figma/afc37.svg'),
                 iconBg: 'bg-[rgba(253,191,64,0.2)]',
               },
               {
@@ -218,7 +219,7 @@ export function HomePage() {
                 title: t.step3Title,
                 desc: t.step3Desc,
                 pill: t.step3Pill,
-                icon: '/assets/figma/745c5.svg',
+                icon: assetUrl('/assets/figma/745c5.svg'),
                 iconBg: 'bg-[#1e4d3b]',
               },
             ].map((item) => (
@@ -228,7 +229,7 @@ export function HomePage() {
               >
                 <div>
                   <div className={`flex size-11 items-center justify-center rounded-[12px] ${item.iconBg}`}>
-                    <img src={item.icon} alt="" className="size-5" />
+                    <img src={assetUrl(item.icon)} alt="" className="size-5" />
                   </div>
                   <p className="mt-5 text-[11px] font-bold uppercase tracking-[0.8px] text-[#7c5800]">
                     {item.step}
@@ -266,7 +267,7 @@ export function HomePage() {
                 className="flex flex-col items-start justify-between rounded-[14px] bg-white p-4 text-start shadow-xs ring-1 ring-[#e6e2d9]/70 transition hover:-translate-y-0.5 hover:ring-[#1e4d3b]"
               >
                 <div className="flex size-10 items-center justify-center rounded-[10px] bg-[#f7f3ea]">
-                  <img src={CATEGORY_ICONS[idx % CATEGORY_ICONS.length]} alt="" className="size-5" />
+                  <img src={assetUrl(CATEGORY_ICONS[idx % CATEGORY_ICONS.length])} alt="" className="size-5" />
                 </div>
                 <div className="mt-4">
                   <p className="text-[14px] font-bold leading-snug text-[#013626]">
@@ -345,7 +346,7 @@ export function HomePage() {
                         }`}
                         aria-label="Wishlist"
                       >
-                        <img src="/assets/figma/394d4.svg" alt="" className="size-4" />
+                        <img src={assetUrl("/assets/figma/394d4.svg")} alt="" className="size-4" />
                       </button>
                     </div>
 
@@ -366,7 +367,7 @@ export function HomePage() {
                         </span>
                         {book.swapEligible && (
                           <span className="inline-flex items-center gap-1 rounded-full bg-[rgba(253,191,64,0.2)] px-2 py-0.5 text-[11px] font-semibold text-[#6f4e00]">
-                            <img src="/assets/figma/66daa.svg" alt="" className="size-3" />
+                            <img src={assetUrl("/assets/figma/66daa.svg")} alt="" className="size-3" />
                             {t.openToSwap}
                           </span>
                         )}
@@ -389,7 +390,7 @@ export function HomePage() {
                           )}
                         </div>
                         <div className="flex items-center gap-1 text-[11px] text-[#717974]">
-                          <img src="/assets/figma/958e8.svg" alt="" className="size-3" />
+                          <img src={assetUrl("/assets/figma/958e8.svg")} alt="" className="size-3" />
                           <span className="truncate max-w-[90px]">{book.hub}</span>
                         </div>
                       </div>
@@ -401,7 +402,7 @@ export function HomePage() {
                     onClick={() => addToCart(book)}
                     className="mt-4 flex h-[40px] w-full items-center justify-center gap-2 rounded-[10px] bg-[#1e4d3b] text-[13.5px] font-semibold text-white transition hover:bg-[#013626]"
                   >
-                    <img src="/assets/figma/4fc2d.svg" alt="" className="size-4" />
+                    <img src={assetUrl("/assets/figma/4fc2d.svg")} alt="" className="size-4" />
                     <span>{t.addToCart}</span>
                   </button>
                 </article>
