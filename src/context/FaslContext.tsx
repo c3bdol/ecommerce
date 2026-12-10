@@ -39,6 +39,17 @@ import type {
 
 const STORAGE_KEY = 'fasl_marketplace_db_v1';
 
+/**
+ * Builds before the base-path fix persisted absolute asset paths WITHOUT the
+ * Vite base (`"/assets/covers/x.svg"`). On a project site those 404, so the
+ * rehydrated state silently overrode the corrected bundle. Rewrite them on
+ * read; already-prefixed values don't match and are left alone.
+ */
+const BASE_URL = import.meta.env.BASE_URL;
+const needsAssetMigration = BASE_URL !== '/' && BASE_URL !== '';
+const migrateAssetPaths = (raw: string): string =>
+  needsAssetMigration ? raw.replace(/"\/assets\//g, `"${BASE_URL}assets/`) : raw;
+
 export interface UserProfile {
   uid?: string;
   name: string;
@@ -192,7 +203,7 @@ function loadPersistedState(): PersistedState {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (!raw) return fallback;
-    const parsed = JSON.parse(raw) as Partial<PersistedState>;
+    const parsed = JSON.parse(migrateAssetPaths(raw)) as Partial<PersistedState>;
     return {
       user: parsed.user ?? fallback.user,
       books: parsed.books?.length ? parsed.books : fallback.books,

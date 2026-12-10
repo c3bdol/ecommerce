@@ -32,10 +32,17 @@ function GlobalOverlays() {
   );
 }
 
+/**
+ * Vite's base for this deployment ("/ecommerce/", or "/" at a domain root).
+ * Router links and asset URLs must both be rooted here, otherwise navigating
+ * away from the entry page lands on github.io/browse — a different site.
+ */
+const BASENAME = import.meta.env.BASE_URL.replace(/\/$/, '') || '/';
+
 export function App() {
   return (
     <FaslProvider>
-      <BrowserRouter>
+      <BrowserRouter basename={BASENAME}>
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/browse" element={<BrowseBooksPage />} />
